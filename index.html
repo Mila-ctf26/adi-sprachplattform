@@ -1,0 +1,1227 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>ADI – Deine digitale Deutschschule</title>
+
+    <meta
+      name="description"
+      content="Deutsch lernen mit ADI. Online-Sprachkurse A1, A2, B1 und B1-Prüfungstraining."
+    />
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Stylesheet und lokale Schriftarten -->
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+
+  <body class="min-h-screen bg-adi-background font-body text-adi-dark antialiased">
+
+    <!-- Header und Navigation -->
+<header class="bg-adi-background">
+  <div
+    class="mx-auto flex max-w-[1440px] flex-wrap items-center
+           justify-between gap-4 px-6 py-6 lg:px-12"
+  >
+    <!-- Logo -->
+    <a href="index.html" aria-label="ADI – Startseite">
+      <img
+        src="/images/ADI-Logo.webp"
+        alt="ADI – Active Digital Individuell"
+        class="w-32 sm:w-40"
+      />
+    </a>
+
+    <!-- Hauptnavigation -->
+    <nav
+      aria-label="Hauptnavigation"
+      class="hidden xl:block"
+    >
+      <ul
+        class="flex flex-wrap items-center justify-center
+               gap-x-6 gap-y-3 text-base font-medium xl:gap-x-10"
+      >
+        <li>
+          <a href="#kurse" class="hover:underline underline-offset-4">
+            Sprachkurse
+          </a>
+        </li>
+
+        <li>
+          <a href="#lernkonzept" class="hover:underline underline-offset-4">
+            Lernkonzept
+          </a>
+        </li>
+
+        <li>
+          <a href="#tarife" class="hover:underline underline-offset-4">
+            Tarife
+          </a>
+        </li>
+
+        <li>
+          <a href="#faq" class="hover:underline underline-offset-4">
+            FAQ
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Anmeldung und Registrierung -->
+    <div class="hidden items-center gap-3 xl:flex">
+
+      <!-- Sprachauswahl -->
+      <div class="mr-4 flex items-center gap-1 text-adi-brown">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="h-5 w-5"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          aria-hidden="true"
+        >
+          <circle cx="12" cy="12" r="10" />
+          <ellipse cx="12" cy="12" rx="4" ry="10" />
+          <path d="M2 12h20" />
+        </svg>
+
+        <select
+          aria-label="Sprache der Webseite auswählen"
+          class="cursor-pointer rounded-md bg-transparent py-3
+                 text-sm font-medium text-adi-brown
+                 focus-visible:outline-1
+                 focus-visible:outline-offset-2"
+        >
+          <option value="de" selected>DE</option>
+          <option value="en" disabled>EN</option>
+          <option value="uk" disabled>UK</option>
+        </select>
+      </div>
+
+      <a
+        href="account.html#login"
+        class="inline-flex items-center justify-center
+               rounded-full border border-adi-brown
+               px-6 py-3 text-sm font-semibold text-adi-brown
+               transition-colors hover:bg-adi-beige"
+      >
+        Anmelden
+      </a>
+
+      <a
+        href="account.html#registrierung"
+        class="inline-flex items-center justify-center gap-3
+               rounded-full bg-adi-brown px-6 py-3
+               text-sm font-semibold text-white
+               transition-colors hover:bg-adi-dark"
+      >
+        Jetzt starten
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <!-- Mobile Sprachauswahl -->
+    <div class="ml-auto flex items-center gap-1 text-adi-brown xl:hidden">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        class="h-5 w-5"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        aria-hidden="true"
+      >
+        <circle cx="12" cy="12" r="10" />
+        <ellipse cx="12" cy="12" rx="4" ry="10" />
+        <path d="M2 12h20" />
+      </svg>
+
+      <select
+        aria-label="Sprache der Webseite auswählen"
+        class="cursor-pointer rounded-md bg-transparent py-3
+               text-sm font-medium
+               focus-visible:outline-1
+               focus-visible:outline-offset-2"
+      >
+        <option value="de" selected>DE</option>
+        <option value="en" disabled>EN</option>
+        <option value="uk" disabled>UK</option>
+      </select>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <details class="relative xl:hidden">
+      <summary
+        aria-label="Mobiles Menü"
+        class="flex h-12 w-12 cursor-pointer list-none
+               items-center justify-center rounded-xl
+               text-adi-brown
+               focus-visible:outline-1
+               focus-visible:outline-offset-2
+               [&::-webkit-details-marker]:hidden"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="h-8 w-8"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path d="M3 6h18M3 12h18M3 18h18" />
+        </svg>
+      </summary>
+
+      <!-- Aufklappbares Menü -->
+      <nav
+        aria-label="Mobile Hauptnavigation"
+        class="absolute right-0 top-full z-50 mt-3
+               w-64 rounded-card bg-adi-white
+               p-6 shadow-xl"
+      >
+        <ul class="flex flex-col gap-5 font-medium">
+          <li><a href="#kurse">Sprachkurse</a></li>
+          <li><a href="#lernkonzept">Lernkonzept</a></li>
+          <li><a href="#tarife">Tarife</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+
+        <!-- Anmeldung und Registrierung -->
+        <div
+          class="mt-6 flex flex-col gap-3
+                 border-t border-adi-beige pt-6"
+        >
+          <a
+            href="account.html#login"
+            class="rounded-full border border-adi-brown
+                   px-5 py-3 text-center font-semibold"
+          >
+            Anmelden
+          </a>
+
+          <a
+            href="account.html#registrierung"
+            class="rounded-full bg-adi-brown px-5 py-3
+                   text-center font-semibold text-white"
+          >
+            Jetzt starten
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </nav>
+    </details>
+  </div>
+</header>
+
+    <!-- Hauptinhalt -->
+    <main id="main-content">
+
+     <!-- Hero-Bereich -->
+    <section
+       id="hero"
+        aria-labelledby="hero-title"
+        class="mx-auto max-w-[1440px] px-0 pt-2 pb-6 sm:px-6 sm:pt-4 sm:pb-10 lg:px-10 lg:py-12"
+    >
+  <div
+   class="grid items-center overflow-hidden
+       rounded-section px-6 py-6
+       sm:px-6 sm:py-8
+       lg:min-h-[600px]
+       md:grid-cols-2 lg:px-16 lg:py-16"
+  >
+    <!-- Text und Call-to-Action -->
+    <div class="relative z-10">
+      <p class="mb-5 text-sm font-semibold uppercase tracking-widest">
+        Deine digitale Deutschschule
+      </p>
+            <h1
+              id="hero-title"
+              class="text-[clamp(3.5rem,6vw,6rem)]
+                     font-extrabold leading-[0.95] tracking-tight"
+            >
+              Lernen.<br />
+              Wachsen.<br />
+              Fliegen.
+            </h1>
+
+            <p class="mt-7 max-w-lg text-lg leading-relaxed">
+              Lerne Deutsch mit ADI – flexibel, individuell
+              und Schritt für Schritt. Entdecke unsere
+              Online-Sprachkurse von A1 bis B1 und bereite
+              dich gezielt auf deine B1-Prüfung vor.
+            </p>
+
+            <!-- Call-to-Action -->
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
+              <a
+                href="account.html#registrierung"
+                class="inline-flex items-center gap-3 rounded-full
+                       bg-adi-brown px-7 py-4 font-semibold
+                       text-white hover:bg-adi-dark
+                       w-full justify-center sm:w-auto"
+              >
+                Jetzt starten
+                <span aria-hidden="true">→</span>
+              </a>
+
+              <a
+                href="#kurse"
+                class="inline-flex items-center rounded-full
+                       border border-adi-brown px-7 py-4
+                       font-semibold hover:bg-white/40
+                       w-full justify-center sm:w-auto"
+              >
+                Kurse entdecken
+              </a>
+            </div>
+
+            <!-- Hinweis zu den Sprachkursen -->
+            <p class="mt-6 text-sm font-medium">
+              Unabhängige Online-Sprachkurse · Keine BAMF-Kurse
+            </p>
+          </div>
+
+          <!-- ADI Maskottchen -->
+          <div
+            class="relative isolate flex items-center justify-center
+                   pt-10 lg:pt-0"
+          >
+            <!-- Organische Hintergrundform -->
+            <div
+              aria-hidden="true"
+              class="hero-blob pointer-events-none absolute
+                     inset-[8%] -z-20"
+            ></div>
+
+            <!-- Dekorative Fluglinie -->
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 600 600"
+              class="pointer-events-none absolute inset-0
+                     -z-10 h-full w-full"
+              fill="none"
+            >
+              <path
+                d="M150 170
+                   C-30 40 230 -20 410 90
+                   S650 280 490 380
+                   S160 570 80 440
+                   C10 330 230 340 210 460
+                   S440 620 570 480"
+                stroke="#3B2418"
+                stroke-width="3"
+                stroke-dasharray="10 12"
+                stroke-linecap="round"
+                opacity="0.65"
+              />
+            </svg>
+            
+            <!-- Bodenschatten unter dem Maskottchen -->
+          <div
+           aria-hidden="true"
+           class="pointer-events-none absolute bottom-[2%]
+                  left-1/2 -z-10 h-6 w-[50%]
+                  -translate-x-1/2 rounded-[50%]
+                  bg-adi-brown/65 blur-md"
+          ></div>
+
+            <!-- Maskottchen im Vordergrund -->
+            <img
+              src="/images/adi-hero.webp"
+              alt="ADI, unser Adler mit Kopfhörern und einem schwarz-rot-goldenen Schal"
+              class="relative h-auto w-full max-w-[520px] object-contain"
+            />
+          </div>
+        </div>
+      </section>
+
+
+     <!-- Sprachkurse -->
+<section
+  id="kurse"
+  aria-labelledby="kurse-title"
+  class="w-full courses-gradient"
+>
+  <div class="mx-auto max-w-[1440px] px-6 py-14 lg:px-12 lg:py-24">
+
+    <!-- Abschnittsüberschrift -->
+    <div class="mx-auto mb-12 max-w-4xl text-center">
+      <p class="mb-4 text-sm font-semibold uppercase tracking-widest">
+        Dein Weg zur deutschen Sprache
+      </p>
+
+      <h2
+        id="kurse-title"
+        class="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl"
+      >
+        Finde deinen Deutschkurs.
+      </h2>
+
+      <p class="mt-5 text-lg leading-relaxed">
+        Vom ersten Wort bis zur B1-Prüfung.
+        Wähle den Kurs, der zu deinem Sprachniveau
+        und deinen persönlichen Zielen passt.
+      </p>
+    </div>
+
+    <!-- Kursübersicht -->
+    <div class="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+
+      <!-- Deutschkurs A1 -->
+      <article
+        class="flex flex-col overflow-hidden rounded-card
+               bg-adi-white shadow-md shadow-adi-brown/10
+               transition-all duration-300 ease-out
+               motion-safe:hover:-translate-y-2
+               hover:shadow-xl hover:shadow-adi-brown/20
+               focus-within:shadow-xl
+               motion-safe:focus-within:-translate-y-2"
+      >
+        <!-- Farbiger Kurskopf -->
+        <div class="bg-[#FCE9AD] px-7 py-6">
+          <p class="font-heading text-7xl font-extrabold">
+            A1
+          </p>
+        </div>
+
+        <!-- Kursinformationen -->
+        <div class="flex flex-1 flex-col p-7">
+          <h3 class="text-2xl font-bold">
+            Dein erster Schritt
+          </h3>
+
+          <p class="mt-3 leading-relaxed">
+            Lerne erste Wörter, einfache Sätze und
+            wichtige Grundlagen für deinen Alltag.
+          </p>
+
+          <ul class="mt-6 space-y-2 text-sm">
+            <li>✓ Videolektionen</li>
+            <li>✓ Live-Unterricht</li>
+            <li>✓ Hausaufgaben mit Feedback</li>
+          </ul>
+
+          <!-- Kurslink -->
+          <div class="mt-auto pt-8">
+            <a
+              href="kurs.html"
+              aria-label="Deutschkurs A1 entdecken"
+              class="flex items-center justify-between gap-3
+                     rounded-full border border-adi-brown
+                     px-5 py-3 font-semibold
+                     transition-colors hover:bg-adi-beige"
+            >
+              Kurs entdecken
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Deutschkurs A2 -->
+      <article
+        class="flex flex-col overflow-hidden rounded-card
+               bg-adi-white shadow-md shadow-adi-brown/10
+               transition-all duration-300 ease-out
+               motion-safe:hover:-translate-y-2
+               hover:shadow-xl hover:shadow-adi-brown/20
+               focus-within:shadow-xl
+               motion-safe:focus-within:-translate-y-2"
+      >
+        <!-- Farbiger Kurskopf -->
+        <div class="bg-[#FFD18C] px-7 py-6">
+          <p class="font-heading text-7xl font-extrabold">
+            A2
+          </p>
+        </div>
+
+        <!-- Kursinformationen -->
+        <div class="flex flex-1 flex-col p-7">
+          <h3 class="text-2xl font-bold">
+            Mehr Sicherheit
+          </h3>
+
+          <p class="mt-3 leading-relaxed">
+            Erweitere deinen Wortschatz und verständige
+            dich sicherer in alltäglichen Situationen.
+          </p>
+
+          <ul class="mt-6 space-y-2 text-sm">
+            <li>✓ Videolektionen</li>
+            <li>✓ Live-Unterricht</li>
+            <li>✓ Hausaufgaben mit Feedback</li>
+          </ul>
+
+          <!-- Kurs noch nicht verfügbar -->
+          <div class="mt-auto pt-8">
+            <button
+              type="button"
+              disabled
+              class="flex w-full cursor-not-allowed
+                     items-center justify-center gap-3
+                     rounded-full border border-adi-brown/30
+                     bg-adi-background px-5 py-3 font-semibold"
+            >
+              Demnächst
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Deutschkurs B1 -->
+      <article
+        class="flex flex-col overflow-hidden rounded-card
+               bg-adi-white shadow-md shadow-adi-brown/10
+               transition-all duration-300 ease-out
+               motion-safe:hover:-translate-y-2
+               hover:shadow-xl hover:shadow-adi-brown/20
+               focus-within:shadow-xl
+               motion-safe:focus-within:-translate-y-2"
+      >
+        <!-- Farbiger Kurskopf -->
+        <div class="bg-adi-beige px-7 py-6">
+          <p class="font-heading text-7xl font-extrabold">
+            B1
+          </p>
+        </div>
+
+        <!-- Kursinformationen -->
+        <div class="flex flex-1 flex-col p-7">
+          <h3 class="text-2xl font-bold">
+            Selbstständig sprechen
+          </h3>
+
+          <p class="mt-3 leading-relaxed">
+            Drücke deine Meinung aus und meistere
+            Gespräche im Alltag selbstständig.
+          </p>
+
+          <ul class="mt-6 space-y-2 text-sm">
+            <li>✓ Videolektionen</li>
+            <li>✓ Live-Unterricht</li>
+            <li>✓ Hausaufgaben mit Feedback</li>
+          </ul>
+
+          <!-- Kurs noch nicht verfügbar -->
+          <div class="mt-auto pt-8">
+            <button
+              type="button"
+              disabled
+              class="flex w-full cursor-not-allowed
+                     items-center justify-center gap-3
+                     rounded-full border border-adi-brown/30
+                     bg-adi-background px-5 py-3 font-semibold"
+            >
+              Demnächst
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- B1-Prüfungstraining -->
+      <article
+        class="flex flex-col overflow-hidden rounded-card
+               bg-adi-white shadow-md shadow-adi-brown/10
+               transition-all duration-300 ease-out
+               motion-safe:hover:-translate-y-2
+               hover:shadow-xl hover:shadow-adi-brown/20
+               focus-within:shadow-xl
+               motion-safe:focus-within:-translate-y-2"
+      >
+        <!-- Farbiger Kurskopf -->
+        <div class="bg-adi-brown px-7 py-6">
+          <p class="font-heading text-7xl font-extrabold text-adi-yellow">
+            B1
+          </p>
+        </div>
+
+        <!-- Kursinformationen -->
+        <div class="flex flex-1 flex-col p-7">
+          <h3 class="text-2xl font-bold">
+            Prüfungstraining
+          </h3>
+
+          <p class="mt-3 leading-relaxed">
+            Bereite dich gezielt auf deine B1-Prüfung
+            vor und trainiere wichtige Prüfungsaufgaben.
+          </p>
+
+          <ul class="mt-6 space-y-2 text-sm">
+            <li>✓ Gezielte Prüfungsvorbereitung</li>
+            <li>✓ Praxisnahe Übungen</li>
+            <li>✓ Feedback von Lehrkräften</li>
+          </ul>
+
+          <!-- Kurs noch nicht verfügbar -->
+          <div class="mt-auto pt-8">
+            <button
+              type="button"
+              disabled
+              class="flex w-full cursor-not-allowed
+                     items-center justify-center gap-3
+                     rounded-full border border-adi-brown/30
+                     bg-adi-background px-5 py-3 font-semibold"
+            >
+              Demnächst
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Hinweis zu den Kursen -->
+    <p class="mt-8 text-center text-sm font-medium">
+      Unsere Online-Sprachkurse sind unabhängige
+      Bildungsangebote und keine BAMF-Kurse.
+    </p>
+
+  </div>
+</section>
+
+     <!-- Lernkonzept -->
+<section
+  id="lernkonzept"
+  aria-labelledby="lernkonzept-title"
+  class="bg-adi-background"
+>
+  <div class="mx-auto max-w-[1440px] px-6 py-14 lg:px-12 lg:py-24">
+
+    <!-- Abschnittsüberschrift -->
+    <div class="mx-auto mb-16 max-w-4xl text-center">
+      <p class="mb-4 text-sm font-semibold uppercase tracking-widest">
+        Dein Lernweg mit ADI
+      </p>
+
+      <h2
+        id="lernkonzept-title"
+        class="text-4xl font-extrabold tracking-tight
+               sm:text-5xl lg:text-6xl"
+      >
+        So lernst du mit ADI.
+      </h2>
+
+      <p class="mt-5 text-lg leading-relaxed">
+        Flexibel lernen. Persönliche Unterstützung.
+        Schritt für Schritt zum Ziel.
+      </p>
+    </div>
+
+    <!-- Lernschritte -->
+    <ol class="grid gap-10 sm:grid-cols-2 xl:grid-cols-4">
+
+      <!-- Schritt 1 -->
+      <li>
+        <div class="mb-6 border-b border-adi-brown/25 pb-5">
+          <span class="font-heading text-6xl font-extrabold text-adi-orange">
+            01
+          </span>
+        </div>
+
+        <h3 class="text-2xl font-bold">
+          Flexibel lernen
+        </h3>
+
+        <p class="mt-4 leading-relaxed">
+          Lerne mit strukturierten Videolektionen
+          in deinem eigenen Tempo. Wiederhole die
+          Inhalte, wann immer du möchtest.
+        </p>
+      </li>
+
+      <!-- Schritt 2 -->
+      <li>
+        <div class="mb-6 border-b border-adi-brown/25 pb-5">
+         <span class="font-heading text-6xl font-extrabold text-adi-orange">
+            02
+          </span>
+        </div>
+
+        <h3 class="text-2xl font-bold">
+          Gemeinsam sprechen
+        </h3>
+
+        <p class="mt-4 leading-relaxed">
+          Vertiefe dein Wissen im Live-Unterricht,
+          stelle Fragen und trainiere deine
+          Sprachkenntnisse gemeinsam mit anderen.
+        </p>
+      </li>
+
+      <!-- Schritt 3 -->
+      <li>
+        <div class="mb-6 border-b border-adi-brown/25 pb-5">
+          <span class="font-heading text-6xl font-extrabold text-adi-orange">
+            03
+          </span>
+        </div>
+
+        <h3 class="text-2xl font-bold">
+          Üben und Feedback erhalten
+        </h3>
+
+        <p class="mt-4 leading-relaxed">
+          Bearbeite nach jeder Lektion passende
+          Aufgaben. Deine Hausaufgaben werden
+          wöchentlich von Lehrkräften überprüft.
+        </p>
+      </li>
+
+      <!-- Schritt 4 -->
+      <li>
+        <div class="mb-6 border-b border-adi-brown/25 pb-5">
+          <span class="font-heading text-6xl font-extrabold text-adi-orange">
+            04
+          </span>
+        </div>
+
+        <h3 class="text-2xl font-bold">
+          Schritt für Schritt wachsen
+        </h3>
+
+        <p class="mt-4 leading-relaxed">
+          Schließe deine Lernaufgaben erfolgreich ab,
+          festige dein Wissen und erreiche gemeinsam
+          mit ADI das nächste Sprachniveau.
+        </p>
+      </li>
+
+    </ol>
+
+    <!-- Hinweis zum Lernfortschritt -->
+    <div
+      class="mt-12 rounded-card bg-adi-beige
+             px-6 py-7 sm:px-10"
+    >
+      <h3 class="text-xl font-bold">
+        Regelmäßigkeit ist der Schlüssel zum Erfolg.
+      </h3>
+
+        <p class="mt-3 leading-relaxed">
+        Reiche deine Hausaufgaben regelmäßig und
+        fristgerecht ein. Die wöchentliche Betreuung
+        hilft dir, Fehler frühzeitig zu erkennen
+        und deine Deutschkenntnisse nachhaltig
+        zu verbessern.
+        </p>
+       </div>
+
+       </div>
+     </section>
+
+     <!-- Tarife -->
+<section
+  id="tarife"
+  aria-labelledby="tarife-title"
+  class="tariffs-gradient"
+>
+  <div class="mx-auto max-w-[1440px] px-6 py-14 lg:px-12 lg:py-24">
+
+    <!-- Abschnittsüberschrift -->
+    <div class="mx-auto mb-12 max-w-4xl text-center">
+      <p class="mb-4 text-sm font-semibold uppercase tracking-widest">
+        Dein Kurs. Dein Tempo.
+      </p>
+
+      <h2
+        id="tarife-title"
+        class="text-4xl font-extrabold tracking-tight
+               sm:text-5xl lg:text-6xl"
+      >
+        Lernen, wie es zu dir passt.
+      </h2>
+
+      <p class="mt-5 text-lg leading-relaxed">
+        Wähle die Unterstützung, die du für
+        deinen persönlichen Lernweg brauchst.
+      </p>
+    </div>
+
+    <!-- Tarifübersicht -->
+    <div class="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">
+
+      <!-- Standard-Tarif -->
+      <article
+        class="flex flex-col rounded-card bg-adi-white
+               p-8 shadow-md shadow-adi-brown/10
+               transition-all duration-300 ease-out
+               motion-safe:hover:-translate-y-2
+               hover:shadow-xl
+               focus-within:shadow-xl
+               sm:p-10"
+      >
+        <h3 class="text-3xl font-extrabold">
+          Standard
+        </h3>
+
+        <p class="mt-3 leading-relaxed">
+          Flexibel und begleitet lernen.
+        </p>
+
+        <!-- Preis -->
+        <div class="my-8 border-y border-adi-brown/20 py-6">
+          <p>
+            <span class="font-heading text-6xl font-extrabold">
+              29 €
+            </span>
+            <span class="text-base">/ Monat</span>
+          </p>
+        </div>
+
+        <!-- Leistungen -->
+        <ul class="space-y-4 leading-relaxed">
+          <li>✓ Alle Videolektionen deines Kurses</li>
+          <li>✓ Regelmäßiger Live-Unterricht</li>
+          <li>✓ Hausaufgaben nach jeder Lektion</li>
+          <li>✓ Wöchentliches Feedback von Lehrkräften</li>
+          <li>✓ Strukturierter Lernplan</li>
+          <li>✓ Lernen im eigenen Tempo</li>
+        </ul>
+
+        <!-- Tarifauswahl -->
+        <div class="mt-auto pt-10">
+          <a
+            href="account.html#registrierung"
+            aria-label="Standard-Tarif wählen"
+            class="flex items-center justify-between
+                   rounded-full border border-adi-brown
+                   px-6 py-4 font-semibold
+                   transition-colors hover:bg-adi-beige"
+          >
+            Tarif wählen
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Intensiv-Tarif -->
+      <article
+        class="flex flex-col rounded-card bg-adi-brown
+               p-8 text-adi-white
+               shadow-md shadow-adi-brown/10
+               transition-all duration-300 ease-out
+               motion-safe:hover:-translate-y-2
+               hover:shadow-xl
+               focus-within:shadow-xl
+               sm:p-10"
+      >
+        <h3 class="text-3xl font-extrabold">
+          Intensiv
+        </h3>
+
+        <p class="mt-3 leading-relaxed">
+          Mehr persönliche Unterstützung.
+        </p>
+
+        <!-- Preis -->
+        <div class="my-8 border-y border-white/25 py-6">
+          <p>
+            <span
+              class="font-heading text-6xl
+                     font-extrabold text-adi-yellow"
+            >
+              59 €
+            </span>
+            <span class="text-base">/ Monat</span>
+          </p>
+        </div>
+
+        <!-- Leistungen -->
+        <ul class="space-y-4 leading-relaxed">
+          <li>✓ Alle Leistungen des Standard-Tarifs</li>
+          <li>✓ Zusätzliche Einzeltermine</li>
+          <li>✓ Individuelle Unterstützung</li>
+          <li>✓ Persönliche Lernberatung</li>
+          <li>✓ Gezieltes Sprachtraining</li>
+          <li>✓ Individuelle Besprechung deiner Lernziele</li>
+        </ul>
+
+        <!-- Tarifauswahl -->
+        <div class="mt-auto pt-10">
+          <a
+            href="account.html#registrierung"
+            aria-label="Intensiv-Tarif wählen"
+            class="flex items-center justify-between
+                   rounded-full border border-adi-white
+                   px-6 py-4 font-semibold
+                   transition-colors hover:bg-white/10"
+          >
+            Tarif wählen
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Hinweis zur Kursbuchung -->
+    <p class="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed">
+      Erstelle zuerst dein persönliches ADI-Konto.
+      Anschließend kannst du deinen Sprachkurs
+      und den passenden Tarif auswählen.
+    </p>
+
+    <!-- Hinweis zum Demonstrationsprojekt -->
+        <p class="mt-3 text-center text-sm">
+          Beispielpreise im Rahmen eines Demonstrationsprojekts.
+       </p>
+
+     </div>
+   </section>
+
+
+    <!-- Häufig gestellte Fragen -->
+<section
+  id="faq"
+  aria-labelledby="faq-title"
+  class="bg-adi-background"
+>
+  <div class="mx-auto max-w-[1440px] px-6 py-14 lg:px-12 lg:py-24">
+
+    <!-- Abschnittsüberschrift -->
+    <div class="mx-auto mb-12 max-w-4xl text-center">
+      <p class="mb-4 text-sm font-semibold uppercase tracking-widest">
+        Gut zu wissen
+      </p>
+
+      <h2
+        id="faq-title"
+        class="text-4xl font-extrabold tracking-tight
+               sm:text-5xl lg:text-6xl"
+      >
+        Noch Fragen?
+      </h2>
+
+      <p class="mt-5 text-lg leading-relaxed">
+        Hier findest du Antworten auf die häufigsten Fragen.
+      </p>
+    </div>
+
+    <!-- FAQ-Liste -->
+    <div class="mx-auto max-w-4xl">
+
+      <!-- Frage 1 -->
+      <details class="group border-b border-adi-brown/25">
+        <summary
+          class="faq-summary flex cursor-pointer items-center
+                 justify-between gap-6 py-6 text-lg font-semibold"
+        >
+          Für wen sind die ADI-Sprachkurse geeignet?
+
+          <span aria-hidden="true"
+                class="text-3xl font-normal group-open:hidden">+</span>
+
+          <span aria-hidden="true"
+                class="hidden text-3xl font-normal group-open:inline">−</span>
+        </summary>
+
+        <p class="pt-4 pb-6 pr-10 leading-relaxed">
+          Unsere Sprachkurse richten sich an alle,
+          die Deutsch von A1 bis B1 lernen oder sich
+          gezielt auf die B1-Prüfung vorbereiten möchten.
+        </p>
+      </details>
+
+      <!-- Frage 2 -->
+      <details class="group border-b border-adi-brown/25">
+        <summary
+          class="faq-summary flex cursor-pointer items-center
+                 justify-between gap-6 py-6 text-lg font-semibold"
+        >
+          Wie funktioniert das Lernen mit ADI?
+
+          <span aria-hidden="true"
+                class="text-3xl font-normal group-open:hidden">+</span>
+
+          <span aria-hidden="true"
+                class="hidden text-3xl font-normal group-open:inline">−</span>
+        </summary>
+
+        <p class="pt-4 pb-6 pr-10 leading-relaxed">
+          Du lernst mit strukturierten Videolektionen,
+          nimmst am Live-Unterricht teil und bearbeitest
+          regelmäßig Aufgaben. So entwickelst du deine
+          Deutschkenntnisse Schritt für Schritt.
+        </p>
+      </details>
+
+      <!-- Frage 3 -->
+      <details class="group border-b border-adi-brown/25">
+        <summary
+          class="faq-summary flex cursor-pointer items-center
+                 justify-between gap-6 py-6 text-lg font-semibold"
+        >
+          Werden meine Hausaufgaben korrigiert?
+
+          <span aria-hidden="true"
+                class="text-3xl font-normal group-open:hidden">+</span>
+
+          <span aria-hidden="true"
+                class="hidden text-3xl font-normal group-open:inline">−</span>
+        </summary>
+
+        <p class="pt-4 pb-6 pr-10 leading-relaxed">
+          Ja. In beiden Tarifen werden deine fristgerecht
+          eingereichten Hausaufgaben wöchentlich von
+          Lehrkräften überprüft. Eine gesammelte Abgabe
+          am Monatsende ist nicht vorgesehen.
+        </p>
+      </details>
+
+      <!-- Frage 4 -->
+      <details class="group border-b border-adi-brown/25">
+        <summary
+          class="faq-summary flex cursor-pointer items-center
+                 justify-between gap-6 py-6 text-lg font-semibold"
+        >
+          Was ist der Unterschied zwischen Standard und Intensiv?
+
+          <span aria-hidden="true"
+                class="text-3xl font-normal group-open:hidden">+</span>
+
+          <span aria-hidden="true"
+                class="hidden text-3xl font-normal group-open:inline">−</span>
+        </summary>
+
+        <p class="pt-4 pb-6 pr-10 leading-relaxed">
+          Beide Tarife enthalten Videolektionen,
+          Live-Unterricht und wöchentliches Feedback.
+          Der Intensiv-Tarif bietet zusätzlich
+          Einzeltermine und individuelle Lernberatung.
+        </p>
+      </details>
+
+      <!-- Frage 5 -->
+      <details class="group border-b border-adi-brown/25">
+        <summary
+          class="faq-summary flex cursor-pointer items-center
+                 justify-between gap-6 py-6 text-lg font-semibold"
+        >
+          Kann ich mich auf die B1-Prüfung vorbereiten?
+
+          <span aria-hidden="true"
+                class="text-3xl font-normal group-open:hidden">+</span>
+
+          <span aria-hidden="true"
+                class="hidden text-3xl font-normal group-open:inline">−</span>
+        </summary>
+
+        <p class="pt-4 pb-6 pr-10 leading-relaxed">
+          Ja. Unser B1-Prüfungstraining hilft dir,
+          typische Prüfungsaufgaben kennenzulernen
+          und deine Sprachkenntnisse gezielt zu trainieren.
+        </p>
+      </details>
+
+      <!-- Frage 6 -->
+      <details class="group border-b border-adi-brown/25">
+        <summary
+          class="faq-summary flex cursor-pointer items-center
+                 justify-between gap-6 py-6 text-lg font-semibold"
+        >
+          Sind die Sprachkurse BAMF-Kurse?
+
+          <span aria-hidden="true"
+                class="text-3xl font-normal group-open:hidden">+</span>
+
+          <span aria-hidden="true"
+                class="hidden text-3xl font-normal group-open:inline">−</span>
+        </summary>
+
+        <p class="pt-4 pb-6 pr-10 leading-relaxed">
+          Nein. ADI bietet unabhängige Online-Sprachkurse
+          an. Es handelt sich nicht um BAMF-Kurse.
+        </p>
+      </details>
+
+      <!-- Frage 7 -->
+      <details class="group border-b border-adi-brown/25">
+        <summary
+          class="faq-summary flex cursor-pointer items-center
+                 justify-between gap-6 py-6 text-lg font-semibold"
+        >
+          Wie kann ich einen Kurs buchen?
+
+          <span aria-hidden="true"
+                class="text-3xl font-normal group-open:hidden">+</span>
+
+          <span aria-hidden="true"
+                class="hidden text-3xl font-normal group-open:inline">−</span>
+        </summary>
+
+        <p class="pt-4 pb-6 pr-10 leading-relaxed">
+          Erstelle zuerst dein persönliches ADI-Konto.
+          Anschließend kannst du deinen Sprachkurs
+          und den passenden Tarif auswählen.
+          Nach der Bezahlung wird dein Kurs freigeschaltet.
+        </p>
+       </details>
+
+       </div>
+      </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+<footer class="bg-adi-brown text-adi-white">
+  <div class="mx-auto max-w-[1440px] px-6 py-16 lg:px-12">
+
+    <!-- Footer-Spalten -->
+    <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+
+      <!-- Marke und Beschreibung -->
+     <div>
+        <a
+         href="index.html"
+         aria-label="ADI – Startseite"
+         class="inline-flex rounded-2xl
+         bg-adi-background p-3"
+        >
+         <img
+           src="/images/ADI-Logo.webp"
+           alt="ADI – Active Digital Individuell"
+           class="h-auto w-40"
+         />
+       </a>
+
+        <p class="mt-6 leading-relaxed text-adi-beige">
+         Deine digitale Deutschschule.<br />
+         Lernen. Wachsen. Fliegen.
+        </p>
+      </div>
+
+      <!-- Sprachkurse -->
+      <nav aria-label="Sprachkurse im Footer">
+        <h2 class="mb-5 text-xl font-bold">
+          Sprachkurse
+        </h2>
+
+        <ul class="space-y-3 text-adi-beige">
+          <li>
+            <a href="#kurse" class="hover:text-white hover:underline">
+              Deutsch A1
+            </a>
+          </li>
+
+          <li>
+            <a href="#kurse" class="hover:text-white hover:underline">
+              Deutsch A2
+            </a>
+          </li>
+
+          <li>
+            <a href="#kurse" class="hover:text-white hover:underline">
+              Deutsch B1
+            </a>
+          </li>
+
+          <li>
+            <a href="#kurse" class="hover:text-white hover:underline">
+              B1-Prüfungstraining
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Weitere Informationen -->
+      <nav aria-label="Weitere Informationen">
+        <h2 class="mb-5 text-xl font-bold">
+          Entdecken
+        </h2>
+
+        <ul class="space-y-3 text-adi-beige">
+          <li>
+            <a href="#lernkonzept" class="hover:text-white hover:underline">
+              Lernkonzept
+            </a>
+          </li>
+
+          <li>
+            <a href="#tarife" class="hover:text-white hover:underline">
+              Tarife
+            </a>
+          </li>
+
+          <li>
+            <a href="#faq" class="hover:text-white hover:underline">
+              FAQ
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Benutzerkonto -->
+      <nav aria-label="ADI-Benutzerkonto">
+        <h2 class="mb-5 text-xl font-bold">
+          Dein ADI-Konto
+        </h2>
+
+        <ul class="space-y-3 text-adi-beige">
+          <li>
+            <a
+              href="account.html#login"
+              class="hover:text-white hover:underline"
+            >
+              Anmelden
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="account.html#registrierung"
+              class="hover:text-white hover:underline"
+            >
+              Registrieren
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <!-- Hinweis zu den Sprachkursen -->
+    <div class="mt-12 border-t border-white/20 pt-6">
+      <p class="text-sm text-adi-beige">
+        Unabhängige Online-Sprachkurse · Keine BAMF-Kurse
+      </p>
+    </div>
+
+    <!-- Rechtliche Informationen -->
+    <div
+      class="mt-6 flex flex-wrap items-center
+             justify-between gap-4 text-sm text-adi-beige"
+    >
+      <p>© 2026 ADI – Active Digital Individuell</p>
+
+      <nav aria-label="Rechtliche Informationen">
+        <ul class="flex flex-wrap gap-6">
+          <li>
+            <a href="impressum.html" class="hover:underline">
+              Impressum
+            </a>
+          </li>
+
+          <li>
+            <a href="datenschutz.html" class="hover:underline">
+              Datenschutz
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+  </div>
+</footer>
+
+  </body>
+</html>

@@ -1,0 +1,234 @@
+@import "tailwindcss";
+
+/* Lokale Schriftarten */
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/outfit";
+
+/* ADI Design System */
+@theme {
+    /* Farben */
+    --color-adi-brown: #3B2418;
+    --color-adi-dark: #24150F;
+    --color-adi-background: #F5F2EB;
+    --color-adi-white: #FFFFFF;
+    --color-adi-beige: #E8D9C4;
+    --color-adi-yellow: #FFB000;
+    --color-adi-orange: #D65F00;
+    --color-adi-red: #D92520;
+    --color-adi-black: #171717;
+
+    /* Typografie */
+    --font-heading: "Outfit Variable", sans-serif;
+    --font-body: "Inter Variable", sans-serif;
+
+    /* Abrundungen */
+    --radius-card: 24px;
+    --radius-section: 32px;
+    --radius-input: 12px;
+}
+
+/* Globale Grundstile */
+@layer base {
+    h1, h2, h3, h4 {
+        font-family: var(--font-heading);
+    }
+
+    body {
+        font-family: var(--font-body);
+    }
+
+    :focus-visible {
+        outline: 3px solid var(--color-adi-brown);
+        outline-offset: 4px;
+    }
+}
+
+/* Organische Hintergrundform im Hero-Bereich */
+.hero-blob {
+    border-radius: 62% 38% 35% 65% / 48% 58% 42% 52%;
+
+    background: linear-gradient(
+        145deg,
+        #FFE8A3 0%,
+        #FFD64A 45%,
+        #FF9A45 100%
+    );
+
+    transform: rotate(-12deg);
+}
+
+/* Sanfter Farbverlauf im Sprachkursbereich */
+.courses-gradient {
+    position: relative;
+
+    background: linear-gradient(
+        145deg,
+        #EDE3D5 0%,
+        #F4EBDD 20%,
+        #FFF0C9 38%,
+        #FFE6A0 47%,
+        #FFC18A 55%,
+        #FFD58A 65%,
+        #FFF0C9 78%,
+        #F4EBDD 90%,
+        #EDE3D5 100%
+    );
+}
+
+/* Gemeinsame Eigenschaften der weichen Übergänge */
+.courses-gradient::before,
+.courses-gradient::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    pointer-events: none;
+}
+
+/* Weicher Übergang am oberen Abschnittsrand */
+.courses-gradient::before {
+    top: 0;
+
+    background: linear-gradient(
+        to bottom,
+        var(--color-adi-background) 0%,
+        transparent 100%
+    );
+}
+
+/* Weicher Übergang am unteren Abschnittsrand */
+.courses-gradient::after {
+    bottom: 0;
+
+    background: linear-gradient(
+        to top,
+        var(--color-adi-background) 0%,
+        transparent 100%
+    );
+}
+
+/* Standard-Markierung der FAQ-Fragen ausblenden */
+.faq-summary {
+    list-style: none;
+}
+
+.faq-summary::-webkit-details-marker {
+    display: none;
+}
+/* Dezenter Tastaturfokus im FAQ-Bereich */
+.faq-summary:focus-visible {
+    outline: none;
+    box-shadow: inset 0 -3px 0 var(--color-adi-orange);
+}
+
+/* Sichtbarer Tastaturfokus auf dunklem Hintergrund */
+footer a:focus-visible {
+    outline: 2px solid var(--color-adi-yellow);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+/* Gespiegelter Farbverlauf im Tarifbereich */
+.tariffs-gradient {
+    position: relative;
+
+    background: linear-gradient(
+        215deg,
+        #EDE3D5 0%,
+        #F4EBDD 20%,
+        #FFF0C9 38%,
+        #FFE6A0 47%,
+        #FFC18A 55%,
+        #FFD58A 65%,
+        #FFF0C9 78%,
+        #F4EBDD 90%,
+        #EDE3D5 100%
+    );
+}
+
+/* Weiche Übergänge am oberen und unteren Rand */
+.tariffs-gradient::before,
+.tariffs-gradient::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    pointer-events: none;
+}
+
+.tariffs-gradient::before {
+    top: 0;
+
+    background: linear-gradient(
+        to bottom,
+        var(--color-adi-background),
+        transparent
+    );
+}
+
+.tariffs-gradient::after {
+    bottom: 0;
+
+    background: linear-gradient(
+        to top,
+        var(--color-adi-background),
+        transparent
+    );
+}
+
+/* Wechsel zwischen Anmeldung und Registrierung */
+.account-forms #registrierung {
+    display: none;
+}
+
+.account-forms #login {
+    display: block;
+}
+
+.account-forms #registrierung:target {
+    display: block;
+}
+
+.account-forms #registrierung:target ~ #login {
+    display: none;
+}
+
+/* Aktive Kontonavigation */
+body:has(.account-forms) a[href="#login"] {
+    text-decoration: underline;
+}
+
+body:has(#registrierung:target) a[href="#login"] {
+    text-decoration: none;
+}
+
+body:has(#registrierung:target) a[href="#registrierung"] {
+    text-decoration: underline;
+}
+
+/* Tastaturfokus im hellen Footer */
+body:has(.account-forms) footer a:focus-visible {
+    outline-color: var(--color-adi-brown);
+}
+
+/* Aktive Registerkarte im Kontobereich */
+nav[aria-label="Kontonavigation"] a[href="#login"] {
+    background-color: var(--color-adi-brown);
+    color: white;
+    text-decoration: none;
+}
+
+body:has(#registrierung:target)
+nav[aria-label="Kontonavigation"] a[href="#login"] {
+    background-color: transparent;
+    color: var(--color-adi-brown);
+}
+
+body:has(#registrierung:target)
+nav[aria-label="Kontonavigation"] a[href="#registrierung"] {
+    background-color: var(--color-adi-brown);
+    color: white;
+    text-decoration: none;
+}

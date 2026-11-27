@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Kursbuchung – ADI</title>
+
+    <meta
+      name="description"
+      content="Wähle deinen Deutschkurs und deinen passenden Lerntarif bei ADI."
+    />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+
+  <body class="bg-adi-background text-adi-brown">
+
+    <!-- Link zum Hauptinhalt -->
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:absolute
+             focus:z-50 focus:bg-white focus:p-4"
+    >
+      Zum Hauptinhalt springen
+    </a>
+
+    <!-- Header -->
+    <header class="border-b border-adi-beige bg-adi-background">
+
+      <div class="mx-auto flex max-w-7xl flex-wrap
+                  items-center justify-between gap-4
+                  px-6 py-5 lg:px-12">
+
+        <a href="index.html" aria-label="ADI – Startseite">
+          <img
+            src="/images/ADI-Logo.webp"
+            alt="ADI – Active Digital Individuell"
+            width="480"
+            height="160"
+            class="h-auto w-40"
+          />
+        </a>
+
+        <a
+          href="dashboard.html"
+          class="text-sm font-semibold underline underline-offset-4"
+        >
+          ← Mein Lernbereich
+        </a>
+
+      </div>
+
+    </header>
+
+    <!-- Hauptinhalt -->
+    <main
+      id="main-content"
+      tabindex="-1"
+      class="mx-auto max-w-7xl px-6 py-12 lg:px-12 lg:py-16"
+    >
+
+      <!-- Seiteneinleitung -->
+      <section aria-labelledby="booking-title" class="mb-10">
+
+        <span class="inline-block rounded-full bg-adi-beige
+                     px-4 py-2 text-xs font-semibold
+                     uppercase tracking-widest">
+          Deine Sprachreise
+        </span>
+
+        <h1
+          id="booking-title"
+          class="mt-5 text-4xl font-bold md:text-5xl"
+        >
+          Dein nächster Schritt.
+        </h1>
+
+        <p class="mt-4 max-w-2xl leading-relaxed">
+          Wähle deinen Sprachkurs und den Tarif, der am besten
+          zu deinen Lernzielen passt. Starte deine persönliche
+          Sprachreise mit ADI.
+        </p>
+
+      </section>
+
+      <!-- Buchungsschritte -->
+      <nav aria-label="Buchungsschritte" class="mb-10">
+
+        <ol class="grid grid-cols-1 gap-2 sm:grid-cols-3 sm:gap-3">
+          <li class="rounded-xl border border-adi-beige
+                     bg-white p-3 text-center sm:p-4">
+
+            <span class="block text-xs font-semibold">
+              Schritt 1
+            </span>
+
+            <span class="mt-1 block text-sm font-semibold">
+              Registrierung
+            </span>
+
+          </li>
+
+          <li
+            aria-current="step"
+            class="rounded-xl bg-adi-yellow p-3
+                   text-center sm:p-4"
+          >
+
+            <span class="block text-xs font-semibold">
+              Schritt 2
+            </span>
+
+            <span class="mt-1 block text-sm font-semibold">
+              Kursbuchung
+            </span>
+
+          </li>
+
+          <li class="rounded-xl border border-adi-beige
+                     bg-white p-3 text-center sm:p-4">
+
+            <span class="block text-xs font-semibold">
+              Schritt 3
+            </span>
+
+            <span class="mt-1 block text-sm font-semibold">
+              Lernstart
+            </span>
+
+          </li>
+
+        </ol>
+
+      </nav>
+
+      <!-- Buchungsformular -->
+      <form
+        aria-label="Kursbuchung – Demonstration"
+        class="grid items-start gap-8
+               lg:grid-cols-[minmax(0,1fr)_380px]"
+      >
+
+        <!-- Kurs- und Tarifauswahl -->
+        <div class="min-w-0 space-y-6">
+
+          <!-- Sprachauswahl -->
+          <fieldset class="min-w-0 rounded-card
+                           border border-adi-beige bg-white p-6">
+
+            <legend class="sr-only">Sprachkurs auswählen</legend>
+
+            <h2 class="text-2xl font-bold">
+              01. Wähle deinen Kurs
+            </h2>
+
+            <p class="mt-2 text-sm">
+              Welches Sprachniveau möchtest du erreichen?
+            </p>
+
+            <div class="mt-6 grid gap-3 sm:grid-cols-2">
+
+              <!-- Deutsch A1 -->
+              <label class="flex cursor-pointer items-start
+                            gap-4 rounded-2xl border-2
+                            border-adi-beige p-5
+                            has-checked:border-adi-brown
+                            has-checked:bg-adi-background">
+
+                <input
+                  type="radio"
+                  name="kurs"
+                  value="a1"
+                  checked
+                  class="mt-1 size-5 shrink-0 accent-adi-brown"
+                />
+
+                <span>
+                  <span class="block font-heading text-2xl font-bold">
+                    A1
+                  </span>
+
+                  <span class="mt-1 block font-semibold">
+                    Deutsch für Anfänger
+                  </span>
+
+                  <span class="mt-2 block text-sm">
+                    Dein Einstieg in die deutsche Sprache.
+                  </span>
+                </span>
+
+              </label>
+
+              <!-- Deutsch A2 -->
+              <label class="flex cursor-not-allowed items-start
+                            gap-4 rounded-2xl border-2
+                            border-adi-beige bg-adi-background p-5">
+
+                <input
+                  type="radio"
+                  name="kurs"
+                  value="a2"
+                  disabled
+                  class="mt-1 size-5 shrink-0"
+                />
+
+                <span>
+                  <span class="block font-heading text-2xl font-bold">
+                    A2
+                  </span>
+
+                  <span class="mt-1 block font-semibold">
+                    Deutsch im Alltag
+                  </span>
+
+                  <span class="mt-2 block text-sm">
+                    Demnächst verfügbar
+                  </span>
+                </span>
+
+              </label>
+
+              <!-- Deutsch B1 -->
+              <label class="flex cursor-not-allowed items-start
+                            gap-4 rounded-2xl border-2
+                            border-adi-beige bg-adi-background p-5">
+
+                <input
+                  type="radio"
+                  name="kurs"
+                  value="b1"
+                  disabled
+                  class="mt-1 size-5 shrink-0"
+                />
+
+                <span>
+                  <span class="block font-heading text-2xl font-bold">
+                    B1
+                  </span>
+
+                  <span class="mt-1 block font-semibold">
+                    Selbstständig Deutsch sprechen
+                  </span>
+
+                  <span class="mt-2 block text-sm">
+                    Demnächst verfügbar
+                  </span>
+                </span>
+
+              </label>
+
+              <!-- Prüfungsvorbereitung -->
+              <label class="flex cursor-not-allowed items-start
+                            gap-4 rounded-2xl border-2
+                            border-adi-beige bg-adi-background p-5">
+
+                <input
+                  type="radio"
+                  name="kurs"
+                  value="pruefung"
+                  disabled
+                  class="mt-1 size-5 shrink-0"
+                />
+
+                <span>
+                  <span class="block font-heading text-2xl font-bold">
+                    B1
+                  </span>
+
+                  <span class="mt-1 block font-semibold">
+                    Prüfungsvorbereitung
+                  </span>
+
+                  <span class="mt-2 block text-sm">
+                    Demnächst verfügbar
+                  </span>
+                </span>
+
+              </label>
+
+            </div>
+
+          </fieldset>
+
+          <!-- Tarifauswahl -->
+          <fieldset class="min-w-0 rounded-card
+                           border border-adi-beige bg-white p-6">
+
+            <legend class="sr-only">Lerntarif auswählen</legend>
+
+            <h2 class="text-2xl font-bold">
+              02. Wähle deinen Tarif
+            </h2>
+
+            <p class="mt-2 text-sm">
+              Lerne in deinem eigenen Tempo oder mit
+              intensiver persönlicher Unterstützung.
+            </p>
+
+            <div class="mt-6 grid gap-4 sm:grid-cols-2">
+
+              <!-- Standard-Tarif -->
+              <label class="block cursor-pointer rounded-2xl
+                            border-2 border-adi-beige p-5
+                            has-checked:border-adi-brown
+                            has-checked:bg-adi-background">
+
+                <span class="flex items-center justify-between gap-3">
+
+                  <span class="font-heading text-xl font-bold">
+                    Standard
+                  </span>
+
+                  <input
+                    type="radio"
+                    name="tarif"
+                    value="standard"
+                    checked
+                    class="size-5 shrink-0 accent-adi-brown"
+                  />
+
+                </span>
+
+                <span class="mt-4 block font-heading text-4xl font-bold">
+                  29 €
+                </span>
+
+                <span class="mt-1 block text-sm">
+                  Beispielpreis pro Monat
+                </span>
+
+                <span class="mt-6 block space-y-3 text-sm">
+                  <span class="block">✓ Alle Kursvideos</span>
+                  <span class="block">✓ Live-Gruppenunterricht</span>
+                  <span class="block">✓ Hausaufgaben</span>
+                  <span class="block">✓ Wöchentliches Feedback</span>
+                </span>
+
+              </label>
+
+              <!-- Intensiv-Tarif -->
+              <label class="block cursor-pointer rounded-2xl
+                            border-2 border-adi-beige p-5
+                            has-checked:border-adi-brown
+                            has-checked:bg-adi-background">
+
+                <span class="flex items-center justify-between gap-3">
+
+                  <span class="font-heading text-xl font-bold">
+                    Intensiv
+                  </span>
+
+                  <input
+                    type="radio"
+                    name="tarif"
+                    value="intensiv"
+                    class="size-5 shrink-0 accent-adi-brown"
+                  />
+
+                </span>
+
+                <span class="mt-4 block font-heading text-4xl font-bold">
+                  59 €
+                </span>
+
+                <span class="mt-1 block text-sm">
+                  Beispielpreis pro Monat
+                </span>
+
+                <span class="mt-6 block space-y-3 text-sm">
+                  <span class="block">✓ Alle Standard-Leistungen</span>
+                  <span class="block">✓ Mehr individuelle Termine</span>
+                  <span class="block">✓ Persönliche Lernbegleitung</span>
+                  <span class="block">✓ Gezieltes Sprachtraining</span>
+                </span>
+
+              </label>
+
+            </div>
+
+          </fieldset>
+
+          <!-- Zahlungsart -->
+          <fieldset class="min-w-0 rounded-card
+                           border border-adi-beige bg-white p-6">
+
+            <legend class="sr-only">Zahlungsart auswählen</legend>
+
+            <h2 class="text-2xl font-bold">
+              03. Wähle deine Zahlungsart
+            </h2>
+
+            <p class="mt-2 text-sm">
+              Die Zahlungsarten dienen ausschließlich der Demonstration.
+            </p>
+
+            <div class="mt-6 space-y-3">
+
+              <!-- PayPal -->
+              <label class="flex cursor-pointer items-center
+                            gap-4 rounded-xl border-2
+                            border-adi-beige p-4
+                            has-checked:border-adi-brown
+                            has-checked:bg-adi-background">
+
+                <input
+                  type="radio"
+                  name="zahlung"
+                  value="paypal"
+                  checked
+                  class="size-5 shrink-0 accent-adi-brown"
+                />
+
+                <span class="font-semibold">PayPal</span>
+
+              </label>
+
+              <!-- Kreditkarte -->
+              <label class="flex cursor-pointer items-center
+                            gap-4 rounded-xl border-2
+                            border-adi-beige p-4
+                            has-checked:border-adi-brown
+                            has-checked:bg-adi-background">
+
+                <input
+                  type="radio"
+                  name="zahlung"
+                  value="kreditkarte"
+                  class="size-5 shrink-0 accent-adi-brown"
+                />
+
+                <span class="font-semibold">Kreditkarte</span>
+
+              </label>
+
+              <!-- SEPA-Lastschrift -->
+              <label class="flex cursor-pointer items-center
+                            gap-4 rounded-xl border-2
+                            border-adi-beige p-4
+                            has-checked:border-adi-brown
+                            has-checked:bg-adi-background">
+
+                <input
+                  type="radio"
+                  name="zahlung"
+                  value="sepa"
+                  class="size-5 shrink-0 accent-adi-brown"
+                />
+
+                <span class="font-semibold">SEPA-Lastschrift</span>
+
+              </label>
+
+            </div>
+
+          </fieldset>
+
+        </div>
+
+        <!-- Buchungsübersicht -->
+        <aside
+          aria-labelledby="summary-title"
+          class="rounded-card bg-adi-brown p-6
+                 text-white lg:sticky lg:top-6 lg:p-8"
+        >
+
+          <span class="text-xs font-semibold uppercase
+                       tracking-widest text-adi-beige">
+            Deine Buchung
+          </span>
+
+          <h2 id="summary-title" class="mt-3 text-2xl font-bold">
+            Buchungsübersicht
+          </h2>
+
+          <!-- ADI-Maskottchen -->
+          <img
+            src="/images/adi-hero.webp"
+            alt=""
+            width="1040"
+            height="1040"
+            class="mx-auto my-6 h-auto w-40"
+          />
+
+          <!-- Kursinformationen -->
+          <dl class="space-y-4 border-y border-white/20 py-6">
+
+            <div class="flex justify-between gap-4">
+              <dt class="text-adi-beige">Sprachkurs</dt>
+              <dd class="font-semibold">Deutsch A1</dd>
+            </div>
+
+            <div class="flex justify-between gap-4">
+              <dt class="text-adi-beige">Kursformat</dt>
+              <dd class="font-semibold">100 % Online</dd>
+            </div>
+
+            <div class="flex justify-between gap-4">
+              <dt class="text-adi-beige">Standard</dt>
+              <dd class="font-semibold">29 € / Monat</dd>
+            </div>
+
+            <div class="flex justify-between gap-4">
+              <dt class="text-adi-beige">Intensiv</dt>
+              <dd class="font-semibold">59 € / Monat</dd>
+            </div>
+
+          </dl>
+
+          <!-- Preisinformation -->
+          <p class="mt-5 text-sm leading-relaxed text-adi-beige">
+            Der monatliche Preis richtet sich nach deinem gewählten
+            Tarif. Eine automatische Preisberechnung ist in diesem
+            Prototyp noch nicht verfügbar.
+          </p>
+
+          <!-- Hinweis zur Demonstration -->
+          <div class="mt-6 rounded-2xl bg-white/10 p-4">
+
+            <p class="font-semibold text-adi-yellow">
+              Demo-Modus
+            </p>
+
+            <p class="mt-2 text-sm leading-relaxed">
+              Es wird keine echte Buchung durchgeführt.
+              Es entstehen keine Kosten und es werden keine
+              Zahlungsdaten übertragen.
+            </p>
+
+          </div>
+
+          <!-- Buchungsfunktion noch nicht verfügbar -->
+          <button
+            type="button"
+            disabled
+            class="mt-6 w-full cursor-not-allowed rounded-full
+                   bg-adi-beige px-6 py-4 font-semibold
+                   text-adi-brown"
+          >
+            Kostenpflichtig buchen · Demnächst
+          </button>
+
+          <!-- Demo-Lernbereich -->
+          <a
+            href="dashboard.html"
+            class="mt-3 block rounded-full bg-adi-yellow
+                   px-6 py-4 text-center font-semibold
+                   text-adi-brown hover:bg-white
+                   focus-visible:outline-white"
+          >
+            Demo-Lernbereich öffnen →
+          </a>
+
+        </aside>
+
+      </form>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-adi-beige">
+
+      <div class="mx-auto flex max-w-7xl flex-wrap
+                  items-center justify-between gap-4
+                  px-6 py-8 lg:px-12">
+
+        <p class="text-sm">
+          © 2026 ADI – Active Digital Individuell
+        </p>
+
+        <p class="text-sm">
+          Frontend-Projekt · Demonstrationsversion
+        </p>
+
+        <a
+          href="index.html"
+          class="text-sm font-semibold underline underline-offset-4"
+        >
+          Zur Startseite
+        </a>
+
+      </div>
+
+    </footer>
+
+  </body>
+</html>

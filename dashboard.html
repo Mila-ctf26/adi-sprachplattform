@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Mein Lernbereich – ADI</title>
+
+    <meta
+      name="description"
+      content="Dein persönlicher Lernbereich bei ADI."
+    />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+
+  <body class="bg-adi-background text-adi-brown">
+
+    <!-- Link zum Hauptinhalt -->
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:absolute
+             focus:z-50 focus:bg-white focus:p-4"
+    >
+      Zum Hauptinhalt springen
+    </a>
+
+    <!-- Dashboard-Layout -->
+    <div class="min-h-screen lg:grid lg:grid-cols-[280px_minmax(0,1fr)]">
+
+      <!-- Seitenleiste -->
+      <aside class="bg-adi-brown p-6 text-white lg:sticky lg:top-0 lg:h-screen lg:self-start lg:overflow-y-auto lg:p-8">
+
+        <!-- Logo -->
+        <a
+          href="index.html"
+          aria-label="ADI – Startseite"
+          class="inline-flex rounded-2xl bg-adi-background p-3
+                 focus-visible:outline-white"
+        >
+          <img
+            src="/images/ADI-Logo.webp"
+            alt="ADI – Active Digital Individuell"
+            width="480"
+            height="160"
+            class="h-auto w-40"
+          />
+        </a>
+
+        <!-- Dashboard-Navigation -->
+        <nav aria-label="Lernbereich" class="mt-8">
+
+          <p class="mb-4 text-xs font-semibold uppercase
+                    tracking-widest text-adi-beige">
+            Mein Lernbereich
+          </p>
+
+          <ul class="grid grid-cols-2 gap-2 lg:grid-cols-1">
+
+            <li>
+              <a href="#uebersicht"
+                 class="flex items-center gap-3 rounded-xl
+                        bg-adi-yellow px-4 py-3 font-semibold
+                        text-adi-brown focus-visible:outline-white">
+
+                <svg aria-hidden="true" class="size-5 shrink-0"
+                     viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="3" width="7" height="7" rx="1"/>
+                  <rect x="14" y="3" width="7" height="7" rx="1"/>
+                  <rect x="3" y="14" width="7" height="7" rx="1"/>
+                  <rect x="14" y="14" width="7" height="7" rx="1"/>
+                </svg>
+
+                Übersicht
+              </a>
+            </li>
+
+            <li>
+              <a href="#meine-kurse"
+                 class="flex items-center gap-3 rounded-xl
+                        px-4 py-3 hover:bg-white/10
+                        focus-visible:outline-white">
+
+                <svg aria-hidden="true" class="size-5 shrink-0"
+                     viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 7C9 4 5 4 3 5v14c3-1 6-1 9 2
+                           3-3 6-3 9-2V5c-2-1-6-1-9 2Z"/>
+                  <path d="M12 7v14"/>
+                </svg>
+
+                Meine Kurse
+              </a>
+            </li>
+
+            <li>
+              <a href="#live-unterricht"
+                 class="flex items-center gap-3 rounded-xl
+                        px-4 py-3 hover:bg-white/10
+                        focus-visible:outline-white">
+
+                <svg aria-hidden="true" class="size-5 shrink-0"
+                     viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="5" width="13" height="14" rx="2"/>
+                  <path d="m16 10 5-4v12l-5-4"/>
+                </svg>
+
+                Live-Unterricht
+              </a>
+            </li>
+
+            <li>
+              <a href="#hausaufgaben"
+                 class="flex items-center gap-3 rounded-xl
+                        px-4 py-3 hover:bg-white/10
+                        focus-visible:outline-white">
+
+                <svg aria-hidden="true" class="size-5 shrink-0"
+                     viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.8">
+                  <rect x="5" y="4" width="14" height="17" rx="2"/>
+                  <path d="M9 4V2h6v2M9 10h6M9 14h6M9 18h4"/>
+                </svg>
+
+                Hausaufgaben
+              </a>
+            </li>
+
+            <li>
+              <a href="#feedback"
+                 class="flex items-center gap-3 rounded-xl
+                        px-4 py-3 hover:bg-white/10
+                        focus-visible:outline-white">
+
+                <svg aria-hidden="true" class="size-5 shrink-0"
+                     viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.8">
+                  <path d="M21 11a9 9 0 0 1-9 9
+                           9 9 0 0 1-4-.9L3 21l1.9-5
+                           A9 9 0 1 1 21 11Z"/>
+                </svg>
+
+                Feedback
+              </a>
+            </li>
+
+            <li>
+              <a href="#termine"
+                 class="flex items-center gap-3 rounded-xl
+                        px-4 py-3 hover:bg-white/10
+                        focus-visible:outline-white">
+
+                <svg aria-hidden="true" class="size-5 shrink-0"
+                     viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="5" width="18" height="16" rx="2"/>
+                  <path d="M7 2v6M17 2v6M3 10h18"/>
+                </svg>
+
+                Termine
+              </a>
+            </li>
+
+          </ul>
+        </nav>
+
+        <!-- Kontobereich -->
+        <nav
+          aria-label="Benutzerkonto"
+          class="mt-8 border-t border-white/20 pt-6"
+        >
+          <ul class="space-y-2">
+
+            <li>
+              <span class="block px-4 py-3 text-sm text-adi-beige">
+                Einstellungen · Demnächst
+              </span>
+            </li>
+
+            <li>
+              <a
+                href="account.html#login"
+                class="block rounded-xl px-4 py-3
+                       hover:bg-white/10 focus-visible:outline-white"
+              >
+                Zur Anmeldung
+              </a>
+            </li>
+
+          </ul>
+        </nav>
+
+      </aside>
+
+      <!-- Hauptinhalt -->
+      <main
+        id="main-content"
+        tabindex="-1"
+        class="min-w-0 p-4 sm:p-6 lg:p-10"
+      >
+
+        <!-- Dashboard-Header -->
+        <header class="mb-8 flex flex-wrap items-center
+                       justify-between gap-4">
+
+          <div>
+            <p class="text-sm font-medium">
+              Dein persönlicher Lernbereich
+            </p>
+
+            <h1 class="mt-2 text-3xl font-bold md:text-4xl">
+              Mein ADI-Dashboard
+            </h1>
+          </div>
+
+          <!-- Benutzerprofil -->
+          <div class="flex items-center gap-3">
+
+            <div
+              aria-hidden="true"
+              class="flex size-12 items-center justify-center
+                     rounded-full bg-adi-beige font-heading
+                     text-xl font-bold"
+            >
+              M
+            </div>
+
+            <div>
+              <p class="font-semibold">Max Muster</p>
+              <p class="text-sm">Deutsch A1</p>
+            </div>
+
+          </div>
+        </header>
+
+        <!-- Übersicht und Willkommensbereich -->
+        <section
+          id="uebersicht"
+          aria-labelledby="welcome-title"
+          class="relative mb-8 overflow-hidden rounded-section
+                 bg-linear-to-br from-adi-yellow to-[#FFD98A]"
+        >
+
+          <div class="grid items-center md:grid-cols-[65%_35%]">
+
+            <!-- Begrüßung -->
+            <div class="relative z-10 p-8 lg:p-12">
+
+              <span class="inline-block rounded-full bg-white/50
+                           px-4 py-2 text-xs font-semibold
+                           uppercase tracking-widest">
+                Deine Sprachreise
+              </span>
+
+              <h2
+                id="welcome-title"
+                class="mt-5 text-3xl font-bold lg:text-5xl"
+              >
+                Willkommen zurück,<br />
+                Max!
+              </h2>
+
+              <p class="mt-4 max-w-lg text-base leading-relaxed">
+                Jeder kleine Schritt bringt dich deinem Ziel näher.
+                Lerne weiter, entdecke neue Wörter und gewinne
+                Sicherheit in der deutschen Sprache.
+              </p>
+
+              <a
+                href="#meine-kurse"
+                class="mt-6 inline-flex items-center gap-4
+                       rounded-full bg-adi-brown px-6 py-3
+                       font-semibold text-white
+                       transition-colors hover:bg-adi-dark"
+              >
+                Weiterlernen
+                <span aria-hidden="true">→</span>
+              </a>
+
+            </div>
+
+            <!-- ADI-Maskottchen -->
+            <div class="flex items-center justify-center
+                        px-6 pb-6 md:p-8">
+
+              <img
+                src="/images/adi-hero.webp"
+                alt=""
+                width="1040"
+                height="1040"
+                class="h-auto w-48 max-w-full object-contain
+                       md:w-64 lg:w-80 xl:w-96"
+              />
+
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Lernfortschritt -->
+        <section
+          id="lernfortschritt"
+          aria-labelledby="progress-title"
+          class="mb-10"
+        >
+
+          <h2 id="progress-title" class="sr-only">
+            Dein Lernfortschritt
+          </h2>
+
+          <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+
+            <!-- Fortschrittskarte -->
+            <article class="rounded-card border border-adi-beige
+                            bg-white p-6">
+
+              <div class="mb-5 flex size-12 items-center
+                          justify-center rounded-xl bg-adi-background">
+
+                <svg aria-hidden="true" class="size-6"
+                     viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2">
+                  <path d="M4 20V12M12 20V7M20 20V3"/>
+                </svg>
+
+              </div>
+
+              <h3 class="font-medium">Lernfortschritt</h3>
+
+              <p class="mt-2 font-heading text-4xl font-bold">
+                35 %
+              </p>
+
+              <progress
+                value="35"
+                max="100"
+                aria-label="Kursfortschritt: 35 Prozent"
+                class="mt-4 block h-2 w-full overflow-hidden
+                       rounded-full bg-adi-beige
+                       [&::-webkit-progress-bar]:bg-adi-beige
+                       [&::-webkit-progress-value]:rounded-full
+                       [&::-webkit-progress-value]:bg-adi-orange
+                       [&::-moz-progress-bar]:bg-adi-orange"
+              >
+                35 %
+              </progress>
+
+              <p class="mt-3 text-sm">
+                Dein Kursfortschritt
+              </p>
+
+            </article>
+
+            <!-- Lektionen -->
+            <article class="rounded-card border border-adi-beige
+                            bg-white p-6">
+
+              <div class="mb-5 flex size-12 items-center
+                          justify-center rounded-xl bg-adi-background">
+
+                <svg aria-hidden="true" class="size-6"
+                     viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 7C9 4 5 4 3 5v14c3-1 6-1 9 2
+                           3-3 6-3 9-2V5c-2-1-6-1-9 2Z"/>
+                  <path d="M12 7v14"/>
+                </svg>
+
+              </div>
+
+              <h3 class="font-medium">Lektionen</h3>
+
+              <p class="mt-2 font-heading text-4xl font-bold">
+                7 / 20
+              </p>
+
+              <p class="mt-4 text-sm">
+                Abgeschlossene Lektionen
+              </p>
+
+            </article>
+
+            <!-- Offene Hausaufgaben -->
+            <article class="rounded-card border border-adi-beige
+                            bg-white p-6">
+
+              <div class="mb-5 flex size-12 items-center
+                          justify-center rounded-xl bg-adi-background">
+
+                <svg aria-hidden="true" class="size-6"
+                     viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.8">
+                  <rect x="5" y="4" width="14" height="17" rx="2"/>
+                  <path d="M9 4V2h6v2M9 10h6M9 14h6M9 18h4"/>
+                </svg>
+
+              </div>
+
+              <h3 class="font-medium">Hausaufgaben</h3>
+
+              <p class="mt-2 font-heading text-4xl font-bold">
+                2 offen
+              </p>
+
+              <a
+                href="#hausaufgaben"
+                class="mt-4 inline-block text-sm font-semibold
+                       underline underline-offset-4"
+              >
+                Aufgaben ansehen →
+              </a>
+
+            </article>
+
+          </div>
+        </section>
+
+        <!-- Meine Kurse -->
+        <section
+          id="meine-kurse"
+          aria-labelledby="courses-title"
+          class="mb-10"
+        >
+
+          <div class="mb-5 flex flex-wrap items-center
+                      justify-between gap-3">
+
+            <h2 id="courses-title" class="text-2xl font-bold">
+              Meine Kurse
+            </h2>
+
+            <a
+              href="index.html#kurse"
+              class="text-sm font-semibold underline underline-offset-4"
+            >
+              Weitere Kurse entdecken →
+            </a>
+
+          </div>
+
+          <article class="rounded-card border border-adi-beige
+                          bg-white p-6 lg:p-8">
+
+            <div class="flex flex-col gap-6 sm:flex-row sm:items-center">
+
+              <!-- Kurskennzeichnung -->
+              <div class="flex size-28 shrink-0 items-center
+                          justify-center rounded-2xl
+                          bg-linear-to-br from-[#FFE8A3] to-adi-yellow">
+
+                <span class="font-heading text-5xl font-bold">
+                  A1
+                </span>
+
+              </div>
+
+              <!-- Kursinformationen -->
+              <div class="min-w-0 flex-1">
+
+                <span class="inline-block rounded-full
+                             bg-adi-background px-3 py-1
+                             text-xs font-semibold">
+                  Aktiver Kurs
+                </span>
+
+                <h3 class="mt-3 text-2xl font-bold">
+                  Deutsch A1
+                </h3>
+
+                <p class="mt-2">
+                  Modul 3 – Mein Alltag
+                </p>
+
+                <div class="mt-4 flex justify-between text-sm">
+                  <span>7 von 20 Lektionen</span>
+                  <span class="font-semibold">35 %</span>
+                </div>
+
+                <progress
+                  value="35"
+                  max="100"
+                  aria-label="Deutsch A1: 35 Prozent abgeschlossen"
+                  class="mt-2 block h-2 w-full overflow-hidden
+                         rounded-full bg-adi-beige
+                         [&::-webkit-progress-bar]:bg-adi-beige
+                         [&::-webkit-progress-value]:rounded-full
+                         [&::-webkit-progress-value]:bg-adi-orange
+                         [&::-moz-progress-bar]:bg-adi-orange"
+                >
+                  35 %
+                </progress>
+
+              </div>
+
+            </div>
+
+            <!-- Aktuelle Lektion -->
+            <div class="mt-6 flex flex-wrap items-center
+                        justify-between gap-4 border-t
+                        border-adi-beige pt-6">
+
+              <div>
+                <p class="text-sm">Nächste Lektion</p>
+                <p class="mt-1 font-semibold">
+                  Lektion 8 – Mein Tagesablauf
+                </p>
+              </div>
+
+              <span class="rounded-full bg-adi-background
+                           px-5 py-3 text-sm font-medium">
+                Lernvideo · Demnächst
+              </span>
+
+            </div>
+
+          </article>
+        </section>
+
+        <!-- Live-Unterricht und Hausaufgaben -->
+        <div class="mb-10 grid gap-6 xl:grid-cols-2">
+
+          <!-- Live-Unterricht -->
+          <section
+            id="live-unterricht"
+            aria-labelledby="live-title"
+            class="rounded-card border border-adi-beige
+                   bg-white p-6 lg:p-8"
+          >
+
+            <div class="mb-5 flex size-12 items-center
+                        justify-center rounded-xl bg-adi-background">
+
+              <svg aria-hidden="true" class="size-6"
+                   viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="5" width="13" height="14" rx="2"/>
+                <path d="m16 10 5-4v12l-5-4"/>
+              </svg>
+
+            </div>
+
+            <h2 id="live-title" class="text-2xl font-bold">
+              Live-Unterricht
+            </h2>
+
+            <p class="mt-2 text-sm leading-relaxed">
+              Übe Deutsch gemeinsam mit deiner Lehrkraft
+              und anderen Lernenden.
+            </p>
+
+            <div class="mt-6 rounded-2xl bg-adi-background p-5">
+
+              <span class="text-xs font-semibold uppercase
+                           tracking-wider">
+                Nächster Termin · Beispiel
+              </span>
+
+              <h3 class="mt-3 text-xl font-bold">
+                Sprechen im Alltag
+              </h3>
+
+              <p class="mt-2">
+                Montag · 10:00–11:00 Uhr
+              </p>
+
+              <p class="mt-2 text-sm">
+                Online-Gruppenunterricht
+              </p>
+
+            </div>
+
+            <a
+              href="#termine"
+              class="mt-6 inline-block font-semibold
+                     underline underline-offset-4"
+            >
+              Alle Termine ansehen →
+            </a>
+
+          </section>
+
+          <!-- Hausaufgaben -->
+          <section
+            id="hausaufgaben"
+            aria-labelledby="homework-title"
+            class="rounded-card border border-adi-beige
+                   bg-white p-6 lg:p-8"
+          >
+
+            <div class="mb-5 flex size-12 items-center
+                        justify-center rounded-xl bg-adi-background">
+
+              <svg aria-hidden="true" class="size-6"
+                   viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="1.8">
+                <rect x="5" y="4" width="14" height="17" rx="2"/>
+                <path d="M9 4V2h6v2M9 10h6M9 14h6M9 18h4"/>
+              </svg>
+
+            </div>
+
+            <h2 id="homework-title" class="text-2xl font-bold">
+              Hausaufgaben
+            </h2>
+
+            <p class="mt-2 text-sm leading-relaxed">
+              Wiederhole das Gelernte und erhalte
+              persönliches Feedback.
+            </p>
+
+            <ul class="mt-6 space-y-3">
+
+              <li class="flex flex-wrap items-center
+                         justify-between gap-3 rounded-2xl
+                         bg-adi-background p-4">
+
+                <div>
+                  <h3 class="font-semibold">Mein Tagesablauf</h3>
+                  <p class="mt-1 text-sm">Schreibaufgabe · Modul 3</p>
+                </div>
+
+                <span class="rounded-full bg-[#FFE8A3]
+                             px-3 py-1 text-xs font-semibold">
+                  Offen
+                </span>
+
+              </li>
+
+              <li class="flex flex-wrap items-center
+                         justify-between gap-3 rounded-2xl
+                         bg-adi-background p-4">
+
+                <div>
+                  <h3 class="font-semibold">Uhrzeiten und Termine</h3>
+                  <p class="mt-1 text-sm">Wortschatz · Modul 3</p>
+                </div>
+
+                <span class="rounded-full bg-[#FFE8A3]
+                             px-3 py-1 text-xs font-semibold">
+                  Offen
+                </span>
+
+              </li>
+
+            </ul>
+
+            <p class="mt-5 text-sm">
+              Die digitale Abgabe wird später ergänzt.
+            </p>
+
+          </section>
+
+        </div>
+
+        <!-- Feedback der Lehrkraft -->
+        <section
+          id="feedback"
+          aria-labelledby="feedback-title"
+          class="mb-10 rounded-card bg-adi-brown
+                 p-6 text-white lg:p-8"
+        >
+
+          <span class="text-xs font-semibold uppercase
+                       tracking-widest text-adi-beige">
+            Persönliche Unterstützung
+          </span>
+
+          <h2 id="feedback-title" class="mt-3 text-2xl font-bold">
+            Feedback deiner Lehrkraft
+          </h2>
+
+          <div class="mt-6 rounded-2xl bg-white/10 p-6">
+
+            <div class="flex items-center gap-4">
+
+              <div
+                aria-hidden="true"
+                class="flex size-12 shrink-0 items-center
+                       justify-center rounded-full bg-adi-yellow
+                       font-heading text-xl font-bold text-adi-brown"
+              >
+                A
+              </div>
+
+              <div>
+                <p class="font-semibold">Anna Weber</p>
+                <p class="text-sm text-adi-beige">
+                  Deutschlehrkraft · Beispielprofil
+                </p>
+              </div>
+
+            </div>
+
+            <blockquote class="mt-5 leading-relaxed">
+              Sehr gut, Max! Du machst tolle Fortschritte.
+              Achte beim Schreiben noch etwas mehr auf die
+              Satzstellung. Übe regelmäßig weiter –
+              du bist auf dem richtigen Weg!
+            </blockquote>
+
+            <p class="mt-4 text-sm text-adi-beige">
+              Feedback zu Modul 2 · Beispieldaten
+            </p>
+
+          </div>
+
+        </section>
+
+        <!-- Termine -->
+        <section
+          id="termine"
+          aria-labelledby="appointments-title"
+          class="mb-10"
+        >
+
+          <h2 id="appointments-title" class="mb-5 text-2xl font-bold">
+            Meine nächsten Termine
+          </h2>
+
+          <div class="overflow-hidden rounded-card
+                      border border-adi-beige bg-white">
+
+            <ul class="divide-y divide-adi-beige">
+
+              <!-- Termin 1 -->
+              <li class="flex flex-wrap items-center gap-5 p-5 lg:p-6">
+
+                <div class="flex size-16 shrink-0 flex-col
+                            items-center justify-center
+                            rounded-xl bg-adi-background">
+
+                  <span class="text-xs font-semibold">MO</span>
+                  <span class="font-heading text-lg font-bold">10:00</span>
+
+                </div>
+
+                <div class="min-w-0 flex-1">
+                  <h3 class="font-semibold">Sprechen im Alltag</h3>
+                  <p class="mt-1 text-sm">
+                    Live-Unterricht · 60 Minuten
+                  </p>
+                </div>
+
+                <span class="rounded-full bg-[#FFE8A3]
+                             px-4 py-2 text-xs font-semibold">
+                  Online
+                </span>
+
+              </li>
+
+              <!-- Termin 2 -->
+              <li class="flex flex-wrap items-center gap-5 p-5 lg:p-6">
+
+                <div class="flex size-16 shrink-0 flex-col
+                            items-center justify-center
+                            rounded-xl bg-adi-background">
+
+                  <span class="text-xs font-semibold">MI</span>
+                  <span class="font-heading text-lg font-bold">14:00</span>
+
+                </div>
+
+                <div class="min-w-0 flex-1">
+                  <h3 class="font-semibold">Grammatik und Wortschatz</h3>
+                  <p class="mt-1 text-sm">
+                    Live-Unterricht · 60 Minuten
+                  </p>
+                </div>
+
+                <span class="rounded-full bg-[#FFE8A3]
+                             px-4 py-2 text-xs font-semibold">
+                  Online
+                </span>
+
+              </li>
+
+              <!-- Termin 3 -->
+              <li class="flex flex-wrap items-center gap-5 p-5 lg:p-6">
+
+                <div class="flex size-16 shrink-0 flex-col
+                            items-center justify-center
+                            rounded-xl bg-adi-background">
+
+                  <span class="text-xs font-semibold">FR</span>
+                  <span class="font-heading text-lg font-bold">16:00</span>
+
+                </div>
+
+                <div class="min-w-0 flex-1">
+                  <h3 class="font-semibold">Hausaufgaben-Feedback</h3>
+                  <p class="mt-1 text-sm">
+                    Wöchentliche Rückmeldung
+                  </p>
+                </div>
+
+                <span class="rounded-full bg-adi-background
+                             px-4 py-2 text-xs font-semibold">
+                  Feedback
+                </span>
+
+              </li>
+
+            </ul>
+
+          </div>
+
+          <p class="mt-3 text-sm">
+            Die angezeigten Termine dienen der Demonstration.
+          </p>
+
+        </section>
+
+        <!-- Hinweis zum Projektprototyp -->
+        <footer class="mt-12 border-t border-adi-beige pt-6">
+
+          <p class="text-sm">
+            ADI – Projektprototyp.
+            Alle angezeigten Lerndaten sind Beispieldaten.
+          </p>
+
+          <a
+            href="index.html"
+            class="mt-3 inline-block text-sm font-semibold
+                   underline underline-offset-4"
+          >
+            Zurück zur Startseite
+          </a>
+
+        </footer>
+
+      </main>
+
+    </div>
+
+  </body>
+</html>

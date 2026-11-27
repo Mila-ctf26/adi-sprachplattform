@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Dein ADI-Konto – Anmeldung und Registrierung</title>
+
+    <meta
+      name="description"
+      content="Starte deine Sprachreise mit ADI. Melde dich an oder erstelle dein persönliches ADI-Konto."
+    />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+
+  <body class="bg-adi-background text-adi-brown">
+
+    <!-- Header -->
+    <header>
+      <div
+        class="mx-auto flex max-w-[1440px] flex-wrap
+               items-center justify-between gap-4
+               px-6 py-6 lg:px-12"
+      >
+        <a href="index.html" aria-label="ADI – Startseite">
+          <img
+            src="/images/ADI-Logo.webp"
+            alt="ADI – Active Digital Individuell"
+            width="480"
+            height="160"
+            class="aspect-[3/1] h-auto w-32 object-contain sm:w-40"
+          />
+        </a>
+
+        <a
+          href="index.html"
+          class="inline-flex items-center gap-3
+                 text-sm font-semibold hover:underline"
+        >
+          <span aria-hidden="true">←</span>
+          Zur Startseite
+        </a>
+      </div>
+    </header>
+
+    <!-- Hauptinhalt -->
+    <main class="mx-auto max-w-[1440px] px-6 py-8 lg:px-12 lg:py-12">
+
+      <div class="grid gap-8 lg:grid-cols-2">
+
+        <!-- Markenbereich -->
+        <section
+          aria-labelledby="welcome-title"
+          class="relative isolate flex flex-col
+                 justify-between overflow-hidden
+                 rounded-section bg-adi-brown
+                 p-8 text-white lg:p-12"
+        >
+
+          <!-- Begrüßung -->
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-widest text-adi-yellow">
+              Dein ADI-Konto
+            </p>
+
+            <h1
+              id="welcome-title"
+              class="mt-5 text-4xl font-bold leading-tight
+                     md:text-5xl xl:text-6xl"
+            >
+              Deine Sprachreise
+              <span class="block text-adi-yellow">
+                beginnt hier.
+              </span>
+            </h1>
+
+            <p class="mt-6 max-w-md text-lg leading-relaxed text-adi-beige">
+              Entdecke neue Möglichkeiten, lerne in deinem
+              eigenen Tempo und erreiche deine Ziele mit ADI.
+            </p>
+          </div>
+
+          <!-- ADI Maskottchen -->
+          <div class="relative isolate mt-8 flex justify-center">
+
+            <div
+              class="hero-blob absolute -z-10
+                     h-[85%] w-[85%] max-w-[420px]"
+              aria-hidden="true"
+            ></div>
+
+            <img
+              src="/images/adi-hero.webp"
+              alt="ADI, dein freundlicher Lernbegleiter"
+              width="1040"
+              height="1040"
+              class="h-auto w-full max-w-[400px] object-contain"
+            />
+          </div>
+
+          <p class="mt-6 text-center font-heading text-xl font-semibold">
+            Lernen. Wachsen. Fliegen.
+          </p>
+
+        </section>
+
+        <!-- Kontobereich -->
+        <div class="rounded-section bg-white p-6 sm:p-10 lg:p-12">
+
+          <div class="mx-auto max-w-lg">
+
+            <p class="text-sm font-semibold uppercase tracking-widest">
+              Willkommen bei ADI
+            </p>
+
+            <!-- Navigation zwischen den Formularen -->
+            <nav
+              aria-label="Kontonavigation"
+              class="mt-6 grid grid-cols-2 gap-2
+                     rounded-full bg-adi-background p-2"
+            >
+              <a
+                href="#login"
+                class="rounded-full px-3 py-3 text-center
+                       text-sm font-semibold
+                       transition-colors hover:bg-adi-beige"
+              >
+                Anmelden
+              </a>
+
+              <a
+                href="#registrierung"
+                class="rounded-full px-3 py-3 text-center
+                       text-sm font-semibold
+                       transition-colors hover:bg-adi-beige"
+              >
+                Registrieren
+              </a>
+            </nav>
+
+            <!-- Formulare -->
+            <div class="account-forms mt-8">
+
+              <!-- Registrierung -->
+              <section
+                id="registrierung"
+                aria-labelledby="registration-title"
+              >
+                <h2
+                  id="registration-title"
+                  class="text-3xl font-bold"
+                >
+                  Erstelle dein Konto.
+                </h2>
+
+                <p class="mt-3 leading-relaxed">
+                  Dein erster Schritt zu einer neuen Sprache.
+                </p>
+
+                <form class="mt-8 space-y-5">
+
+                  <!-- Vorname und Nachname -->
+                  <div class="grid gap-5 sm:grid-cols-2">
+
+                    <div>
+                      <label for="firstname" class="mb-2 block text-sm font-semibold">
+                        Vorname
+                      </label>
+
+                      <input
+                        id="firstname"
+                        type="text"
+                        autocomplete="given-name"
+                        placeholder="Dein Vorname"
+                        required
+                        class="w-full rounded-input border
+                               border-adi-brown/40 px-4 py-3"
+                      />
+                    </div>
+
+                    <div>
+                      <label for="lastname" class="mb-2 block text-sm font-semibold">
+                        Nachname
+                      </label>
+
+                      <input
+                        id="lastname"
+                        type="text"
+                        autocomplete="family-name"
+                        placeholder="Dein Nachname"
+                        required
+                        class="w-full rounded-input border
+                               border-adi-brown/40 px-4 py-3"
+                      />
+                    </div>
+
+                  </div>
+
+                  <!-- E-Mail-Adresse -->
+                  <div>
+                    <label for="register-email" class="mb-2 block text-sm font-semibold">
+                      E-Mail-Adresse
+                    </label>
+
+                    <input
+                      id="register-email"
+                      type="email"
+                      autocomplete="email"
+                      placeholder="name@beispiel.de"
+                      required
+                      class="w-full rounded-input border
+                             border-adi-brown/40 px-4 py-3"
+                    />
+                  </div>
+
+                  <!-- Passwort -->
+                  <div>
+                    <label for="register-password" class="mb-2 block text-sm font-semibold">
+                      Passwort
+                    </label>
+
+                    <input
+                      id="register-password"
+                      type="password"
+                      autocomplete="new-password"
+                      minlength="8"
+                      aria-describedby="password-hint"
+                      required
+                      class="w-full rounded-input border
+                             border-adi-brown/40 px-4 py-3"
+                    />
+
+                    <p id="password-hint" class="mt-2 text-sm">
+                      Mindestens 8 Zeichen.
+                    </p>
+                  </div>
+
+                  <!-- Passwort bestätigen -->
+                  <div>
+                    <label for="confirm-password" class="mb-2 block text-sm font-semibold">
+                      Passwort wiederholen
+                    </label>
+
+                    <input
+                      id="confirm-password"
+                      type="password"
+                      autocomplete="new-password"
+                      minlength="8"
+                      required
+                      class="w-full rounded-input border
+                             border-adi-brown/40 px-4 py-3"
+                    />
+                  </div>
+
+                  <!-- Datenschutz -->
+                  <div class="flex items-start gap-3">
+                    <input
+                      id="privacy"
+                      type="checkbox"
+                      required
+                      class="mt-1 h-5 w-5 shrink-0 accent-adi-brown"
+                    />
+
+                    <label for="privacy" class="text-sm leading-relaxed">
+                      Ich habe die
+                      <a href="datenschutz.html" class="font-semibold underline">
+                        Datenschutzhinweise
+                      </a>
+                      gelesen.
+                    </label>
+                  </div>
+
+                  <!-- Registrierung im Prototyp -->
+                  <button
+                    type="button"
+                    disabled
+                    class="w-full cursor-not-allowed rounded-full
+                           bg-adi-yellow px-6 py-4 font-semibold
+                           text-adi-dark"
+                  >
+                    Konto erstellen
+                    <span aria-hidden="true">→</span>
+                  </button>
+
+                </form>
+
+                <!-- Demo-Zugang zur Kursbuchung -->
+                <div class="mt-4">
+
+                  <a
+                    href="buchung.html"
+                    class="block w-full rounded-full bg-adi-brown
+                           px-6 py-4 text-center font-semibold
+                           text-white transition-colors
+                           hover:bg-adi-dark"
+                  >
+                    Weiter zur Kursbuchung
+                    <span aria-hidden="true">→</span>
+                  </a>
+
+                  <p class="mt-3 text-center text-sm leading-relaxed">
+                    Demo-Zugang ohne Anmeldung oder Registrierung.
+                  </p>
+
+                </div>
+
+                <p class="mt-6 text-center text-sm">
+                  Du hast bereits ein Konto?
+                  <a href="#login" class="font-semibold underline">
+                    Jetzt anmelden
+                  </a>
+                </p>
+
+              </section>
+
+              <!-- Anmeldung -->
+              <section id="login" aria-labelledby="login-title">
+
+                <h2 id="login-title" class="text-3xl font-bold">
+                  Schön, dass du da bist!
+                </h2>
+
+                <p class="mt-3 leading-relaxed">
+                  Melde dich an und setze deine Sprachreise fort.
+                </p>
+
+                <form class="mt-8 space-y-5">
+
+                  <!-- E-Mail-Adresse -->
+                  <div>
+                    <label for="login-email" class="mb-2 block text-sm font-semibold">
+                      E-Mail-Adresse
+                    </label>
+
+                    <input
+                      id="login-email"
+                      type="email"
+                      autocomplete="username"
+                      placeholder="name@beispiel.de"
+                      required
+                      class="w-full rounded-input border
+                             border-adi-brown/40 px-4 py-3"
+                    />
+                  </div>
+
+                  <!-- Passwort -->
+                  <div>
+                    <label for="login-password" class="mb-2 block text-sm font-semibold">
+                      Passwort
+                    </label>
+
+                    <input
+                      id="login-password"
+                      type="password"
+                      autocomplete="current-password"
+                      required
+                      class="w-full rounded-input border
+                             border-adi-brown/40 px-4 py-3"
+                    />
+                  </div>
+
+                  <!-- Anmeldung im Prototyp -->
+                  <button
+                    type="button"
+                    disabled
+                    class="w-full cursor-not-allowed rounded-full
+                           bg-adi-yellow px-6 py-4 font-semibold
+                           text-adi-dark"
+                  >
+                    Anmelden
+                    <span aria-hidden="true">→</span>
+                  </button>
+
+                </form>
+
+                <!-- Demo-Zugang zum Dashboard -->
+                <div class="mt-4">
+
+                  <a
+                    href="dashboard.html"
+                    class="block w-full rounded-full bg-adi-brown
+                           px-6 py-4 text-center font-semibold
+                           text-white transition-colors
+                           hover:bg-adi-dark"
+                  >
+                    Demo-Lernbereich öffnen
+                    <span aria-hidden="true">→</span>
+                  </a>
+
+                  <p class="mt-3 text-center text-sm leading-relaxed">
+                    Demo-Zugang ohne Anmeldung oder Registrierung.
+                  </p>
+
+                </div>
+
+                <p class="mt-6 text-center text-sm">
+                  Noch kein ADI-Konto?
+                  <a href="#registrierung" class="font-semibold underline">
+                    Jetzt registrieren
+                  </a>
+                </p>
+
+              </section>
+
+            </div>
+
+            <!-- Hinweis zum Projektprototyp -->
+            <aside class="mt-8 rounded-card bg-adi-background p-5">
+
+              <p class="font-semibold">
+                ADI – Projektprototyp
+              </p>
+
+              <p class="mt-2 text-sm leading-relaxed">
+                Anmeldung und Registrierung dienen der
+                Demonstration. Es werden keine Konten erstellt
+                und keine persönlichen Daten übermittelt.
+                Bitte verwende keine echten Zugangsdaten.
+              </p>
+
+            </aside>
+
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Kompakter Footer -->
+    <footer>
+      <div
+        class="mx-auto flex max-w-[1440px] flex-wrap
+               items-center justify-between gap-4
+               px-6 py-8 text-sm lg:px-12"
+      >
+        <p>© 2026 ADI – Active Digital Individuell</p>
+
+        <nav aria-label="Rechtliche Informationen">
+          <ul class="flex flex-wrap gap-6">
+            <li>
+              <a href="impressum.html" class="hover:underline">
+                Impressum
+              </a>
+            </li>
+            <li>
+              <a href="datenschutz.html" class="hover:underline">
+                Datenschutz
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+
+  </body>
+</html>
