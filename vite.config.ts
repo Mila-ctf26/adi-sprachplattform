@@ -17,6 +17,7 @@ export default defineConfig({
         buchung: resolve(__dirname, 'buchung.html'),
         impressum: resolve(__dirname, 'impressum.html'),
         datenschutz: resolve(__dirname, 'datenschutz.html'),
+        design: resolve(__dirname, 'design.html'),
       },
     },
   },

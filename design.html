@@ -1,0 +1,543 @@
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Design-Dokumentation der ADI Sprachlernplattform." />
+    <title>Design-Dokumentation | ADI</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+
+  <body class="bg-adi-background text-adi-brown">
+
+    <!-- Header -->
+    <header>
+      <div class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-6 py-6 lg:px-12">
+        <a href="index.html" aria-label="ADI – Startseite">
+          <img
+            src="/images/ADI-Logo.webp"
+            alt="ADI – Active Digital Individuell"
+            width="480"
+            height="160"
+            class="h-auto w-32 sm:w-40"
+          />
+        </a>
+
+        <a href="index.html" class="font-semibold hover:underline">
+          ← Zur Startseite
+        </a>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-[1440px] space-y-16 px-6 py-8 lg:px-12 lg:py-12">
+
+      <!-- Einführung und Projektidee -->
+      <section class="grid items-center gap-8 rounded-section bg-adi-brown p-8 text-white md:grid-cols-2 lg:p-16">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-widest text-adi-yellow">
+            Design-Dokumentation
+          </p>
+
+          <h1 class="mt-5 text-4xl font-bold leading-tight lg:text-6xl">
+            Von der Idee
+            <span class="block text-adi-yellow">zum Design.</span>
+          </h1>
+
+          <p class="mt-6 text-lg leading-relaxed">
+            ADI – Active Digital Individuell ist das Konzept einer modernen,
+            freundlichen und benutzerorientierten Sprachlernplattform.
+          </p>
+
+          <p class="mt-6 font-heading text-2xl font-semibold">
+            Lernen. Wachsen. Fliegen.
+          </p>
+        </div>
+
+        <img
+          src="/images/adi-hero.webp"
+          alt="ADI, der freundliche Adler mit Headset und Schal"
+          width="1040"
+          height="1040"
+          class="mx-auto h-auto w-full max-w-[400px]"
+        />
+      </section>
+
+      <!-- Maskottchen und Markenidentität -->
+      <section aria-labelledby="maskottchen-title">
+        <p class="font-semibold uppercase tracking-widest">01 — Markenidentität</p>
+
+        <h2 id="maskottchen-title" class="mt-3 text-3xl font-bold lg:text-4xl">
+          Das Maskottchen ADI
+        </h2>
+
+        <div class="mt-8 grid items-center gap-8 lg:grid-cols-2">
+          <figure>
+            <img
+             src="/images/design/konzept.webp"
+             width="1248"
+             height="1248"
+              alt="Konzept des Maskottchens ADI mit verschiedenen Entwicklungsstufen von A1 bis B2 und unterschiedlichen Emotionen"
+              class="h-auto w-full rounded-card"
+              loading="lazy"
+            />
+            <figcaption class="mt-3 text-sm">
+              Erster Konzeptentwurf für das Maskottchen.
+            </figcaption>
+          </figure>
+
+          <div class="rounded-card bg-white p-8">
+            <h3 class="text-2xl font-bold">Ein freundlicher Lernbegleiter</h3>
+
+            <p class="mt-4 leading-relaxed">
+              Der Adler ADI symbolisiert Lernen, Wachstum und Freiheit.
+              Das Maskottchen macht die Benutzeroberfläche freundlicher
+              und persönlicher.
+            </p>
+
+            <h3 class="mt-8 text-xl font-bold">Gamification</h3>
+
+            <p class="mt-3 leading-relaxed">
+              In Zukunft soll sich das Maskottchen mit jedem erreichten
+              Sprachniveau weiterentwickeln und den Lernfortschritt
+              sichtbar machen.
+            </p>
+
+            <h3 class="mt-8 text-xl font-bold">KI-Assistent</h3>
+
+            <p class="mt-3 leading-relaxed">
+              ADI soll Fragen beantworten, sprachliche Themen erklären,
+              bei Übungen helfen und die Lernenden motivieren.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Planung und Wireframes -->
+      <section aria-labelledby="planung-title">
+        <p class="font-semibold uppercase tracking-widest">02 — Planung</p>
+
+        <h2 id="planung-title" class="mt-3 text-3xl font-bold lg:text-4xl">
+          Struktur und Wireframes
+        </h2>
+
+        <p class="mt-4 max-w-3xl leading-relaxed">
+          Vor der technischen Umsetzung wurden erste Wireframes erstellt.
+          Sie zeigen die grundlegende Seitenstruktur, die Navigation
+          und die Anordnung wichtiger Inhalte.
+        </p>
+
+        <div class="mt-8 grid gap-6 lg:grid-cols-2">
+
+          <figure class="rounded-card bg-white p-4 sm:p-6">
+            <img
+              src="/images/design/startseiten-wireframe.png"
+              alt="Wireframe der Startseite mit Navigation, Hero-Bereich, Kursübersicht und Footer"
+              width="1536"
+              height="1024"
+              class="h-auto w-full rounded-input"
+              loading="lazy"
+            />
+            <figcaption class="mt-4">
+              <h3 class="text-xl font-bold">Startseite</h3>
+              <p class="mt-2 text-sm">
+                Navigation, Hero-Bereich, Kursübersicht und Footer.
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-card bg-white p-4 sm:p-6">
+            <img
+              src="/images/design/Dashboard.png"
+              alt="Wireframe des Dashboards mit Sidebar, Willkommensbereich und Kurskarten"
+              width="1536"
+              height="1024"
+              class="h-auto w-full rounded-input"
+              loading="lazy"
+            />
+            <figcaption class="mt-4">
+              <h3 class="text-xl font-bold">Dashboard</h3>
+              <p class="mt-2 text-sm">
+                Persönlicher Lernbereich mit Navigation und Kursübersicht.
+              </p>
+            </figcaption>
+          </figure>
+
+        </div>
+
+        <p class="mt-6 text-sm">
+          Die ursprünglichen Entwürfe wurden während der Entwicklung
+          ergänzt und weiterentwickelt.
+        </p>
+      </section>
+
+      <!-- User Flow -->
+      <section aria-labelledby="flow-title">
+        <p class="font-semibold uppercase tracking-widest">03 — User Experience</p>
+
+        <h2 id="flow-title" class="mt-3 text-3xl font-bold lg:text-4xl">
+          User Flow – Weg zum Kurs
+        </h2>
+
+        <figure class="mt-8 rounded-card bg-white p-4 sm:p-6">
+          <img
+            src="/images/design/Weg.png"
+            alt="Ursprünglicher User Flow: Registrierung, Anmeldung, Plattform, Kurs auswählen und Lektion starten"
+            class="h-auto w-full rounded-input"
+            loading="lazy"
+          />
+
+          <figcaption class="mt-4 leading-relaxed">
+            Der erste Entwurf zeigt den geplanten Weg von der
+            Registrierung bis zur ersten Lektion.
+            Im aktuellen Prototyp wurde dieser Ablauf um eine
+            separate Kursbuchungsseite ergänzt.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- Farbkonzept -->
+      <section aria-labelledby="farben-title">
+        <p class="font-semibold uppercase tracking-widest">04 — Design-System</p>
+
+        <h2 id="farben-title" class="mt-3 text-3xl font-bold lg:text-4xl">
+          Farbkonzept
+        </h2>
+
+        <p class="mt-4 max-w-3xl leading-relaxed">
+          Die warme Farbpalette vermittelt Vertrauen, Motivation und
+          eine freundliche Lernatmosphäre. Die Farbkombination Schwarz,
+          Rot und Gold erinnert an die deutsche Flagge und schafft
+          eine direkte Verbindung zur deutschen Sprache.
+        </p>
+
+        <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
+          <!-- Primärfarbe -->
+          <article class="overflow-hidden rounded-card border border-adi-brown/20 bg-white">
+            <div class="h-28 bg-adi-brown"></div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold">Primärfarbe</h3>
+              <p class="mt-2 font-semibold">Braun · #3B2418</p>
+              <p class="mt-3 text-sm">
+                Wichtige Aktionen, Navigation und aktive Elemente.
+              </p>
+            </div>
+          </article>
+
+          <!-- Sekundärfarbe -->
+          <article class="overflow-hidden rounded-card border border-adi-brown/20 bg-white">
+            <div class="h-28 bg-adi-beige"></div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold">Sekundärfarbe</h3>
+              <p class="mt-2 font-semibold">Beige · #E8D9C4</p>
+              <p class="mt-3 text-sm">
+                Ergänzende Elemente und alternative Aktionen.
+              </p>
+            </div>
+          </article>
+
+          <!-- Akzentfarbe Gelb -->
+          <article class="overflow-hidden rounded-card border border-adi-brown/20 bg-white">
+            <div class="h-28 bg-adi-yellow"></div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold">Akzentfarbe</h3>
+              <p class="mt-2 font-semibold">Gelb · #FFB000</p>
+              <p class="mt-3 text-sm">
+                Call-to-Action, Highlights und Motivation.
+              </p>
+            </div>
+          </article>
+
+          <!-- Akzentfarbe Orange -->
+          <article class="overflow-hidden rounded-card border border-adi-brown/20 bg-white">
+            <div class="h-28 bg-adi-orange"></div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold">Akzentfarbe</h3>
+              <p class="mt-2 font-semibold">Orange · #D65F00</p>
+              <p class="mt-3 text-sm">
+                Visuelle Akzente, Energie und Dynamik.
+              </p>
+            </div>
+          </article>
+
+          <!-- Hintergrundfarbe -->
+          <article class="overflow-hidden rounded-card border border-adi-brown/20 bg-white">
+            <div class="h-28 border-b border-adi-beige bg-adi-background"></div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold">Hintergrundfarbe</h3>
+              <p class="mt-2 font-semibold">Creme · #F5F2EB</p>
+              <p class="mt-3 text-sm">
+                Ruhige und freundliche Seitenfläche.
+              </p>
+            </div>
+          </article>
+
+          <!-- Oberflächenfarbe Weiß -->
+          <article class="overflow-hidden rounded-card border border-adi-brown/20 bg-white">
+            <div class="h-28 border-b border-adi-beige bg-white"></div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold">Oberflächenfarbe</h3>
+              <p class="mt-2 font-semibold">Weiß · #FFFFFF</p>
+              <p class="mt-3 text-sm">
+                Cards, Formulare und helle Inhaltsbereiche.
+              </p>
+            </div>
+          </article>
+
+          <!-- Oberflächenfarbe Dunkelbraun -->
+          <article class="overflow-hidden rounded-card border border-adi-brown/20 bg-white">
+            <div class="h-28 bg-adi-dark"></div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold">Oberflächenfarbe</h3>
+              <p class="mt-2 font-semibold">Dunkelbraun · #24150F</p>
+              <p class="mt-3 text-sm">
+                Dunkle Panels, Navigation und Footer.
+              </p>
+            </div>
+          </article>
+
+          <!-- Textfarbe -->
+          <article class="overflow-hidden rounded-card border border-adi-brown/20 bg-white">
+            <div class="flex h-28 items-center justify-center bg-adi-black text-4xl font-bold text-white">
+              Aa
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold">Textfarbe</h3>
+              <p class="mt-2 font-semibold">Schwarz · #171717</p>
+              <p class="mt-3 text-sm">
+                Lesetexte und Überschriften. Auf dunklen Flächen
+                wird auch Weiß verwendet.
+              </p>
+            </div>
+          </article>
+
+          <!-- Statusfarbe -->
+          <article class="overflow-hidden rounded-card border border-adi-brown/20 bg-white">
+            <div class="h-28 bg-adi-red"></div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold">Statusfarbe</h3>
+              <p class="mt-2 font-semibold">Rot · #D92520</p>
+              <p class="mt-3 text-sm">
+                Bereits im Logo vorhanden. Zukünftig für
+                Fehlermeldungen vorgesehen.
+              </p>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="mt-6 leading-relaxed">
+          Fehlermeldungen sollen zukünftig nicht nur durch Farbe,
+          sondern auch durch verständliche Texte und Symbole
+          gekennzeichnet werden.
+        </p>
+      </section>
+
+      <!-- Typografie -->
+      <section aria-labelledby="typografie-title">
+        <p class="font-semibold uppercase tracking-widest">05 — Typografie</p>
+
+        <h2 id="typografie-title" class="mt-3 text-3xl font-bold lg:text-4xl">
+          Schriftarten und visuelle Hierarchie
+        </h2>
+
+        <div class="mt-8 grid gap-6 lg:grid-cols-2">
+
+          <article class="rounded-card bg-adi-brown p-8 text-white lg:p-12">
+            <p class="text-sm uppercase tracking-widest text-adi-yellow">
+              Headline Font
+            </p>
+
+            <div class="mt-6 font-heading text-8xl font-bold" aria-hidden="true">
+              Aa
+            </div>
+
+            <h3 class="mt-6 font-heading text-4xl font-bold">Outfit</h3>
+
+            <p class="mt-4 font-heading text-2xl">
+              Lernen. Wachsen. Fliegen.
+            </p>
+
+            <p class="mt-6 leading-relaxed">
+              Modern, freundlich und ausdrucksstark.
+              Für Überschriften und wichtige Aussagen.
+            </p>
+          </article>
+
+          <article class="rounded-card bg-white p-8 lg:p-12">
+            <p class="text-sm uppercase tracking-widest">Body Font</p>
+
+            <div class="mt-6 font-body text-8xl" aria-hidden="true">
+              Aa
+            </div>
+
+            <h3 class="mt-6 font-body text-4xl font-semibold">Inter</h3>
+
+            <p class="mt-4 font-body text-lg leading-relaxed">
+              Gemeinsam lernen wir Schritt für Schritt.
+              Entdecke die deutsche Sprache in deinem eigenen Tempo.
+            </p>
+
+            <p class="mt-6 leading-relaxed">
+              Klar, neutral und gut lesbar.
+              Für Fließtexte, Navigation und Formulare.
+            </p>
+          </article>
+
+        </div>
+
+        <!-- Beispiele für die Texthierarchie -->
+        <div class="mt-6 space-y-6 rounded-card bg-white p-8 lg:p-12">
+          <p class="text-sm font-semibold uppercase tracking-widest">
+            Typografische Hierarchie
+          </p>
+
+          <div>
+            <p class="text-sm">H1 — Hauptüberschrift</p>
+            <p class="mt-2 font-heading text-4xl font-bold lg:text-6xl">
+              Deine Sprachreise.
+            </p>
+          </div>
+
+          <div>
+            <p class="text-sm">H2 — Abschnittsüberschrift</p>
+            <p class="mt-2 font-heading text-3xl font-bold">
+              Unsere Deutschkurse
+            </p>
+          </div>
+
+          <div>
+            <p class="text-sm">H3 — Unterüberschrift</p>
+            <p class="mt-2 font-heading text-xl font-semibold">
+              Deutsch lernen mit ADI
+            </p>
+          </div>
+
+          <div>
+            <p class="text-sm">Body — Fließtext</p>
+            <p class="mt-2 max-w-2xl leading-relaxed">
+              Eine klare visuelle Hierarchie, ausreichende Abstände
+              und eine angenehme Zeilenhöhe erleichtern das Lesen
+              und die Orientierung auf der Webseite.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Barrierefreiheit -->
+      <section
+        aria-labelledby="accessibility-title"
+        class="rounded-section bg-adi-dark p-8 text-white lg:p-12"
+      >
+        <p class="font-semibold uppercase tracking-widest text-adi-yellow">
+          06 — Accessibility
+        </p>
+
+        <h2 id="accessibility-title" class="mt-3 text-3xl font-bold lg:text-4xl">
+          Barrierefreiheit und Benutzerfreundlichkeit
+        </h2>
+
+        <ul class="mt-8 grid gap-4 sm:grid-cols-2">
+          <li class="rounded-input bg-adi-brown p-5">Semantische HTML-Struktur</li>
+          <li class="rounded-input bg-adi-brown p-5">Ausreichende Farbkontraste</li>
+          <li class="rounded-input bg-adi-brown p-5">Lesbare Schriftgrößen</li>
+          <li class="rounded-input bg-adi-brown p-5">Alternativtexte für Bilder</li>
+          <li class="rounded-input bg-adi-brown p-5">Verständliche Formularbeschriftungen</li>
+          <li class="rounded-input bg-adi-brown p-5">Sichtbare Fokusmarkierungen</li>
+          <li class="rounded-input bg-adi-brown p-5">Navigation mit der Tastatur</li>
+          <li class="rounded-input bg-adi-brown p-5">Responsive Design</li>
+        </ul>
+      </section>
+
+      <!-- Technische Umsetzung und Testing -->
+      <section aria-labelledby="technik-title">
+        <p class="font-semibold uppercase tracking-widest">07 — Entwicklung</p>
+
+        <h2 id="technik-title" class="mt-3 text-3xl font-bold lg:text-4xl">
+          Technische Umsetzung und Testing
+        </h2>
+
+        <div class="mt-8 flex flex-wrap gap-3">
+          <span class="rounded-full bg-adi-brown px-5 py-3 text-white">HTML5</span>
+          <span class="rounded-full bg-adi-brown px-5 py-3 text-white">CSS3</span>
+          <span class="rounded-full bg-adi-brown px-5 py-3 text-white">Tailwind CSS</span>
+          <span class="rounded-full bg-adi-brown px-5 py-3 text-white">Vite</span>
+          <span class="rounded-full bg-adi-brown px-5 py-3 text-white">Git</span>
+          <span class="rounded-full bg-adi-brown px-5 py-3 text-white">GitHub Pages</span>
+        </div>
+
+        <p class="mt-6 max-w-3xl leading-relaxed">
+          Der Frontend-Prototyp wurde ohne JavaScript umgesetzt.
+          Die Bilder wurden optimiert und die Schriftarten lokal
+          eingebunden. Die Hauptseiten wurden mit Lighthouse getestet.
+        </p>
+
+        <div class="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
+
+          <div class="rounded-card bg-white p-6 text-center">
+            <p class="text-3xl font-bold lg:text-4xl">88–97</p>
+            <p class="mt-3 text-sm">Performance</p>
+          </div>
+
+          <div class="rounded-card bg-white p-6 text-center">
+            <p class="text-4xl font-bold">100</p>
+            <p class="mt-3 text-sm">Accessibility</p>
+          </div>
+
+          <div class="rounded-card bg-white p-6 text-center">
+            <p class="text-4xl font-bold">100</p>
+            <p class="mt-3 text-sm">Best Practices</p>
+          </div>
+
+          <div class="rounded-card bg-white p-6 text-center">
+            <p class="text-4xl font-bold">100</p>
+            <p class="mt-3 text-sm">SEO</p>
+          </div>
+
+        </div>
+
+        <p class="mt-4 text-sm">
+          Ergebnisse der bisherigen Lighthouse-Tests der Hauptseiten.
+          Die Werte können je nach Testbedingungen variieren.
+        </p>
+      </section>
+
+      <!-- Ausblick -->
+      <section class="rounded-section bg-adi-yellow p-8 lg:p-12">
+        <h2 class="text-3xl font-bold lg:text-4xl">
+          Ausblick und Weiterentwicklung
+        </h2>
+
+        <p class="mt-4 max-w-3xl leading-relaxed">
+          In Zukunft soll ADI um echte Benutzerkonten, interaktive
+          Lernaufgaben, Lernvideos, Live-Unterricht, persönliches
+          Feedback, Online-Zahlungen, Gamification und einen
+          KI-Assistenten erweitert werden.
+        </p>
+
+        <a
+          href="index.html"
+          class="mt-8 inline-flex rounded-full bg-adi-brown px-8 py-4 font-semibold text-white hover:bg-adi-dark"
+        >
+          Zur ADI-Sprachplattform →
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-12 bg-adi-dark text-white">
+      <div class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-6 px-6 py-8 lg:px-12">
+        <p>© 2026 ADI – Frontend-Projekt</p>
+
+        <nav aria-label="Footer-Navigation" class="flex flex-wrap gap-6 text-sm">
+          <a href="index.html" class="hover:underline">Startseite</a>
+          <a href="impressum.html" class="hover:underline">Impressum</a>
+          <a href="datenschutz.html" class="hover:underline">Datenschutz</a>
+        </nav>
+      </div>
+    </footer>
+
+  </body>
+</html>
